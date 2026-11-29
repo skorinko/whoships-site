@@ -3,6 +3,23 @@
     <channel>
         <title>Whoships</title>
         <item>
+            <title>1.1.1</title>
+            <pubDate>Sun, 29 Nov 2026 16:29:33 +0100</pubDate>
+            <link>https://whoships.app/</link>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+  <li>Usage statistics now also say which features are used, like sign-in steps, settings and widget sizes, so we can see what helps and what gets in the way. Never your GitHub data, organization or anything you type. Turn them off in Settings › General.</li>
+</ul>
+]]></description>
+            <enclosure url="https://downloads.whoships.app/Whoships-1.1.1-29.dmg" length="5646266" type="application/octet-stream" sparkle:edSignature="hBASaJTHqzFgGTMxkbWeTv2gOUtoNxakEHn/OqYVxj7SGm99pWITKXl+g2JscfmlFJERAQDYTwbj5v8dJWMGBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://downloads.whoships.app/Whoships29-27.delta" sparkle:deltaFrom="27" length="473434" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NMzV577fa+BtZ/laT4YwHTF9t1WFkbF+2CNRF80DPu8iBfOsyBZykgMI/vKANkAi0nvGBD3Pt54IeifmF2xbDw=="/>
+                <enclosure url="https://downloads.whoships.app/Whoships29-26.delta" sparkle:deltaFrom="26" length="510582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gubXVbtihS0+3VyS97Jshplf1/ueGfkkDA+7N+iXMv/hGIVC0lJYPKFCMiInaQcb/Hzqnkpga/0GZYsEhvLHBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.19</title>
             <pubDate>Thu, 19 Nov 2026 14:23:18 +0100</pubDate>
             <link>https://whoships.app/</link>
