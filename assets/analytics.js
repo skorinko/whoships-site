@@ -10,21 +10,46 @@
   var APP = "whoships";
   var host = location.hostname;
   // Attribution for this visit: utm_* from the URL, else from the previous page on this site
-  // (same-origin referrers include the query), plus the external referrer's host.
+  // (same-origin referrers include the query); ref = the external referrer's host, else the URL's
+  // ref=. Nothing is stored: internal links carry these in their URL instead (carryAttribution), so
+  // a visitor who browses before buying or downloading is still credited to where they came from.
   var UTM = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+  var CARRIED = UTM.concat("ref");
   function attribution() {
     var out = {};
     var here = new URLSearchParams(location.search);
     var prev = null;
     try { prev = document.referrer ? new URL(document.referrer) : null; } catch (e) { }
     var sameSite = prev && prev.hostname === host;
-    var from = here.get("utm_source") ? here : sameSite ? prev.searchParams : here;
+    var from = here.get("utm_source") || here.get("ref") || !sameSite ? here : prev.searchParams;
     UTM.forEach(function (k) { if (from.get(k)) out[k] = from.get(k); });
-    if (prev && !sameSite) out.ref = prev.hostname;
+    var ref = prev && !sameSite ? prev.hostname : from.get("ref");
+    if (ref) out.ref = ref;
     return out;
   }
 
   window.whoshipsAttribution = attribution; // buy.js puts it on the Paddle checkout
+
+  // Internal page links (including the language switcher) get this visit's utm_* / ref, set on load
+  // so every way of opening a link carries them. Visits with no source (crawlers among them) leave
+  // links untouched; pages are canonicalized, so the query never splits them in search.
+  function carryAttribution() {
+    var attr = attribution();
+    if (!Object.keys(attr).length) return;
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      try {
+        var url = new URL(a.getAttribute("href"), location.href);
+        if (url.origin !== location.origin || a.hasAttribute("download")) return;
+        if (/^\/(download|_e\/|assets\/)|\.(xml|txt|dmg|json)$/.test(url.pathname)) return; // /download: the click handler adds them
+        if (url.pathname === location.pathname && url.hash && !url.search) return; // in-page anchor
+        if (CARRIED.some(function (k) { return url.searchParams.has(k); })) return;
+        Object.keys(attr).forEach(function (k) { url.searchParams.set(k, attr[k]); });
+        a.href = url.toString();
+      } catch (e) { }
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", carryAttribution);
+  else carryAttribution();
 
   // App Store badges: <a href="https://apps.apple.com/app/id<app ID>?pt=<provider ID>&mt=12" data-track="appstore">.
   // ct= (Apple's campaign token) becomes this visit's source, the same label the dashboard uses

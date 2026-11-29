@@ -7,7 +7,7 @@ const appcast = readFileSync(new URL("../../appcast.xml", import.meta.url), "utf
 const latest = appcast.match(/<item>[\s\S]*?<sparkle:shortVersionString>([^<]+)<[\s\S]*?<\/item>/);
 const latestDate = appcast.match(/<item>[\s\S]*?<pubDate>([^<]+)</);
 
-// Site locales: the app's 11 interface languages. `paddle` is Paddle checkout's locale code.
+// Site locales: the app's 11 interface languages. `paddle` is Paddle checkout's locale code (its own list: zh-TW, not zh-Hant; pt-BR apart from pt).
 const locales = [
   { code: "en", prefix: "", hreflang: "en", intl: "en", og: "en_US", name: "English", paddle: "en" },
   { code: "de", prefix: "/de", hreflang: "de", intl: "de", og: "de_DE", name: "Deutsch", paddle: "de" },
@@ -16,10 +16,10 @@ const locales = [
   { code: "it", prefix: "/it", hreflang: "it", intl: "it", og: "it_IT", name: "Italiano", paddle: "it" },
   { code: "ja", prefix: "/ja", hreflang: "ja", intl: "ja", og: "ja_JP", name: "日本語", paddle: "ja" },
   { code: "ko", prefix: "/ko", hreflang: "ko", intl: "ko", og: "ko_KR", name: "한국어", paddle: "ko" },
-  { code: "pt-br", prefix: "/pt-br", hreflang: "pt-BR", intl: "pt-BR", og: "pt_BR", name: "Português (Brasil)", paddle: "pt" },
+  { code: "pt-br", prefix: "/pt-br", hreflang: "pt-BR", intl: "pt-BR", og: "pt_BR", name: "Português (Brasil)", paddle: "pt-BR" },
   { code: "pt-pt", prefix: "/pt-pt", hreflang: "pt-PT", intl: "pt-PT", og: "pt_PT", name: "Português (Portugal)", paddle: "pt" },
   { code: "zh-hans", prefix: "/zh-hans", hreflang: "zh-Hans", intl: "zh-Hans", og: "zh_CN", name: "简体中文", paddle: "zh-Hans" },
-  { code: "zh-hant", prefix: "/zh-hant", hreflang: "zh-Hant", intl: "zh-Hant", og: "zh_TW", name: "繁體中文", paddle: "zh-Hant" },
+  { code: "zh-hant", prefix: "/zh-hant", hreflang: "zh-Hant", intl: "zh-Hant", og: "zh_TW", name: "繁體中文", paddle: "zh-TW" },
 ];
 
 function intlLocale(code) {
