@@ -7,10 +7,11 @@ and this file together.
 
 ## Before you launch anything
 
-- [ ] **People can pay.** `assets/buy.js` has the live Paddle token and price; confirm Paddle has
-      approved whoships.app and a live checkout opens on `https://whoships.app/buy/`. The App Store
-      version is still "coming soon". A launch sends one burst of visitors: if they can't buy after
-      the trial, it's wasted.
+- [x] **People can pay.** `assets/buy.js` has the live Paddle token and price; Paddle has approved
+      whoships.app, the default payment link is `https://whoships.app/buy/` (Checkout settings,
+      required for any live checkout), and a live checkout opens there (checked 2026-11-29). The App
+      Store version is still "coming soon". A launch sends one burst of visitors: if they can't buy
+      after the trial, it's wasted. Still worth one real purchase and refund before launch.
 - [ ] The `seo-foundation` site is deployed, Search Console and Bing are set up, sitemap submitted.
 - [ ] 60-second demo video uploaded (script below), so every listing can link it.
 - [ ] Images ready: `assets/dashboard.png`, `assets/widgets.png` (2880×1800, sample data), plus the
