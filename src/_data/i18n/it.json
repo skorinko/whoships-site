@@ -42,7 +42,7 @@
       ["Dove appare", "Widget della scrivania di ogni dimensione, la barra dei menu, una dashboard che occupa tutta la scrivania e le notifiche."],
       ["Prezzo", "I dati di esempio sono sempre gratuiti. Monitorare la tua organizzazione è gratis per 14 giorni, poi €19.99 / US$19.99 una tantum. Nessun abbonamento."],
       ["Requisiti", "macOS 26 o versioni successive e un account GitHub con accesso all’organizzazione su github.com."],
-      ["Privacy", "Solo l’app comunica con GitHub. Il tuo accesso resta nel portachiavi del Mac e i tuoi dati GitHub restano sul tuo Mac. La versione App Store non ci invia nulla; la versione di whoships.app invia statistiche di utilizzo anonime, che puoi disattivare."],
+      ["Privacy", "Solo l’app comunica con GitHub. Il tuo accesso resta nel portachiavi del Mac e i tuoi dati GitHub restano sul tuo Mac. L’app invia statistiche di utilizzo anonime, senza alcun dato GitHub, che puoi disattivare."],
       ["Lingue", "Inglese, tedesco, spagnolo, francese, italiano, giapponese, coreano, portoghese (Brasile e Portogallo) e cinese (semplificato e tradizionale)."]
     ]
   },
@@ -210,7 +210,7 @@
     "items": [
       ["Che cos’è Whoships?", "Whoships è un’app per Mac che mostra pull request, revisioni, CI, avvisi di sicurezza e metriche DORA di un’organizzazione GitHub nei widget della scrivania, nella barra dei menu e in una dashboard che occupa tutta la scrivania. Ti dice cosa ha bisogno di te, cosa stai aspettando, chi lavora su cosa e cosa sta andando a fuoco."],
       ["A chi è rivolto Whoships?", "A staff engineer, team lead, engineering manager e CTO che vogliono sapere cosa conta nella loro organizzazione senza aprire venti schede del browser. I singoli sviluppatori usano Tocca a me e Sto aspettando per far avanzare le proprie pull request."],
-      ["Il mio codice o i miei dati vengono inviati ai vostri server?", "No. Solo l’app comunica con GitHub. Il tuo accesso resta nel portachiavi del Mac, e ciò che Whoships legge resta sul tuo Mac. La versione App Store non ci invia nulla. La versione di whoships.app invia statistiche di utilizzo anonime, senza alcun dato GitHub, che puoi disattivare in Impostazioni › Generali."],
+      ["Il mio codice o i miei dati vengono inviati ai vostri server?", "No. Solo l’app comunica con GitHub. Il tuo accesso resta nel portachiavi del Mac, e ciò che Whoships legge resta sul tuo Mac. L’app invia statistiche di utilizzo anonime, come le funzioni usate, senza alcun dato GitHub. Puoi disattivarle in Impostazioni › Generali."],
       ["Whoships modifica qualcosa su GitHub?", "No. Whoships legge soltanto. Non commenta, non approva, non fa merge, non riavvia esecuzioni e non cambia impostazioni."],
       ["Mi serve l’approvazione della mia organizzazione?", "Se la tua organizzazione limita le app OAuth, un owner approva Whoships una volta. Whoships ti aiuta a richiederlo e copia un messaggio già pronto per un owner. Un token di accesso personale funziona senza questa approvazione."],
       ["Posso provarlo senza accedere?", "Sì. «Prova con dati di esempio» riempie ogni monitor, ogni widget e la dashboard con un’organizzazione inventata, senza account GitHub. I dati di esempio sono sempre gratuiti."],

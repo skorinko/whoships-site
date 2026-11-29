@@ -15,7 +15,7 @@ Key facts:
 - Explains why CI failed (tests, lint, build, timeout, out of disk, out of memory, network, access denied and more) from the check, the failed step and the job log.
 - DORA metrics from GitHub Deployments, releases or merges to production branches; a deploy counts as failed when a hotfix or revert lands within 24 hours.
 - Sign in with GitHub (OAuth device flow) or a classic personal access token with repo, read:org and read:user scopes. Organizations that restrict OAuth apps need an owner to approve Whoships once.
-- Privacy: GitHub data and the sign-in stay on the Mac. The App Store version sends nothing to the developer; the whoships.app version sends anonymous usage statistics (no GitHub data), which can be turned off.
+- Privacy: GitHub data and the sign-in stay on the Mac. Both versions (App Store and whoships.app) send anonymous usage statistics, like which features are used (no GitHub data), which can be turned off.
 - Available as a direct download from whoships.app (license key, sold via Paddle); Mac App Store version coming soon.
 - Not affiliated with GitHub, Inc.
 - Website and app available in: {% for l in site.locales %}{{ l.name }}{% if not loop.last %}, {% endif %}{% endfor %}.
