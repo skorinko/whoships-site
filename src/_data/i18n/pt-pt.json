@@ -29,7 +29,7 @@
   "cta": {
     "download": "Descarregar para Mac",
     "pricing": "€19.99 uma vez · Preço",
-    "note": "Gratuito durante 14 dias com a sua própria organização e, depois, uma compra única. Sem subscrição. Requer macOS 26 ou posterior. Brevemente na Mac App Store.",
+    "note": "Gratuito durante 14 dias com a sua própria organização e, depois, uma compra única. Sem subscrição. Requer macOS 26 ou posterior. Também na Mac App Store.",
     "appStoreAlt": "Descarregar na Mac App Store",
     "bandTitle": "Veja o pulso da sua organização na secretária",
     "bandText": "Descarregue o Whoships e experimente-o já com dados de exemplo, sem conta. Acompanhe a sua própria organização gratuitamente durante 14 dias."
@@ -172,7 +172,7 @@
     ],
     "waysTitle": "Duas formas de comprar",
     "wayWeb": "<strong>Neste site</strong>: descarregue o Whoships em whoships.app, experimente-o durante 14 dias e desbloqueie-o com uma chave de licença. O nosso processo de encomenda é conduzido pelo nosso revendedor online Paddle.com, que é o Merchant of Record (vendedor oficial) destas encomendas.",
-    "wayStore": "<strong>Na Mac App Store</strong> (brevemente): descarregue o Whoships gratuitamente, comece o período experimental de 14 dias e compre o Whoships Lifetime dentro da app. A Apple trata desse pagamento, e a compra pode ser partilhada através da Partilha com a família.",
+    "wayStore": "<strong>Na Mac App Store</strong>: descarregue o Whoships gratuitamente, comece o período experimental de 14 dias e compre o Whoships Lifetime dentro da app. A Apple trata desse pagamento, e a compra pode ser partilhada através da Partilha com a família.",
     "smallKeys": "Uma chave de licença desbloqueia a versão descarregada de whoships.app; uma compra na App Store desbloqueia a versão da App Store. As compras não passam de uma versão para a outra.",
     "smallTerms": "Requer macOS 26 ou posterior e uma conta GitHub com acesso à organização que quer acompanhar. Cada pessoa precisa da sua própria licença. Ao comprar, aceita os <a href=\"/terms/\">Termos</a> e a <a href=\"/refunds/\">Política de reembolso</a>. Questões: <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
     "js": {

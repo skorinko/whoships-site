@@ -29,7 +29,7 @@
   "cta": {
     "download": "Mac 版をダウンロード",
     "pricing": "€19.99 の買い切り · 価格",
-    "note": "自分の Organization で14日間無料、その後は買い切り購入。サブスクリプションはありません。macOS 26 以降が必要です。Mac App Store にも近日登場予定。",
+    "note": "自分の Organization で14日間無料、その後は買い切り購入。サブスクリプションはありません。macOS 26 以降が必要です。Mac App Store でも入手できます。",
     "appStoreAlt": "Mac App Store からダウンロード",
     "bandTitle": "Organization の鼓動を、あなたのデスクトップに",
     "bandText": "Whoships をダウンロードすれば、アカウント不要のサンプルデータですぐに試せます。自分の Organization も14日間無料で見守れます。"
@@ -172,7 +172,7 @@
     ],
     "waysTitle": "2つの購入方法",
     "wayWeb": "<strong>このウェブサイトから</strong>：whoships.app から Whoships をダウンロードして14日間試し、ライセンスキーでロックを解除します。ご注文の手続きは、オンライン販売代理店の Paddle.com が行います。Paddle.com はこれらの注文の販売者（Merchant of Record）です。",
-    "wayStore": "<strong>Mac App Store から</strong>（近日公開）：Whoships を無料でダウンロードし、14日間のトライアルを始めて、アプリ内で Whoships Lifetime を購入します。支払いは Apple が処理し、ファミリー共有で共有できます。",
+    "wayStore": "<strong>Mac App Store から</strong>：Whoships を無料でダウンロードし、14日間のトライアルを始めて、アプリ内で Whoships Lifetime を購入します。支払いは Apple が処理し、ファミリー共有で共有できます。",
     "smallKeys": "ライセンスキーで解除できるのは whoships.app からダウンロードした版、App Store での購入で解除できるのは App Store 版です。購入はこの2つの版のあいだで移行できません。",
     "smallTerms": "macOS 26 以降と、監視したい Organization にアクセスできる GitHub アカウントが必要です。ライセンスは1人につき1つ必要です。購入により、<a href=\"/terms/\">利用規約</a>と<a href=\"/refunds/\">返金ポリシー</a>に同意したものとみなされます。お問い合わせ：<a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>。",
     "js": {

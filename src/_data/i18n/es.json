@@ -29,7 +29,7 @@
   "cta": {
     "download": "Descargar para Mac",
     "pricing": "€19.99 una vez · Precio",
-    "note": "Gratis durante 14 días con tu propia organización y después un pago único. Sin suscripción. Requiere macOS 26 o posterior. Muy pronto en el Mac App Store.",
+    "note": "Gratis durante 14 días con tu propia organización y después un pago único. Sin suscripción. Requiere macOS 26 o posterior. También en el Mac App Store.",
     "appStoreAlt": "Descárgalo en el Mac App Store",
     "bandTitle": "El pulso de tu organización en tu escritorio",
     "bandText": "Descarga Whoships y pruébalo ya con datos de ejemplo, sin crear cuenta. Sigue tu propia organización gratis durante 14 días."
@@ -172,7 +172,7 @@
     ],
     "waysTitle": "Dos formas de comprar",
     "wayWeb": "<strong>Desde esta web</strong>: descarga Whoships desde whoships.app, pruébalo durante 14 días y desbloquéalo con una clave de licencia. Nuestro proceso de pedidos lo gestiona nuestro revendedor en línea Paddle.com, que actúa como Merchant of Record (vendedor oficial) de estos pedidos.",
-    "wayStore": "<strong>Desde el Mac App Store</strong> (muy pronto): descarga Whoships gratis, empieza la prueba de 14 días y compra Whoships Lifetime dentro de la app. Apple gestiona ese pago, y la compra se puede compartir con En familia.",
+    "wayStore": "<strong>Desde el Mac App Store</strong>: descarga Whoships gratis, empieza la prueba de 14 días y compra Whoships Lifetime dentro de la app. Apple gestiona ese pago, y la compra se puede compartir con En familia.",
     "smallKeys": "Una clave de licencia desbloquea la versión descargada de whoships.app; una compra en el App Store desbloquea la versión del App Store. Las compras no se pueden pasar de una a otra.",
     "smallTerms": "Requiere macOS 26 o posterior y una cuenta de GitHub con acceso a la organización que quieres seguir. Cada persona necesita su propia licencia. Al comprar aceptas las <a href=\"/terms/\">Condiciones</a> y la <a href=\"/refunds/\">Política de reembolsos</a>. Preguntas: <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
     "js": {

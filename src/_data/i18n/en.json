@@ -29,7 +29,7 @@
   "cta": {
     "download": "Download for Mac",
     "pricing": "€19.99 once · Pricing",
-    "note": "Free for 14 days with your own organization, then a one-time purchase. No subscription. Requires macOS 26 or later. Coming soon to the Mac App Store.",
+    "note": "Free for 14 days with your own organization, then a one-time purchase. No subscription. Requires macOS 26 or later. Also on the Mac App Store.",
     "appStoreAlt": "Download on the Mac App Store",
     "bandTitle": "See your organization's pulse on your desktop",
     "bandText": "Download Whoships and try it with sample data right away, no account needed. Watch your own organization free for 14 days."
@@ -172,7 +172,7 @@
     ],
     "waysTitle": "Two ways to buy",
     "wayWeb": "<strong>From this website</strong>: download Whoships from whoships.app, try it for 14 days, and unlock it with a license key. Our order process is conducted by our online reseller Paddle.com, who is the Merchant of Record for these orders.",
-    "wayStore": "<strong>From the Mac App Store</strong> (coming soon): download Whoships free, start the 14-day trial and buy Whoships Lifetime inside the app. Apple handles that payment, and it can be shared through Family Sharing.",
+    "wayStore": "<strong>From the Mac App Store</strong>: download Whoships free, start the 14-day trial and buy Whoships Lifetime inside the app. Apple handles that payment, and it can be shared through Family Sharing.",
     "smallKeys": "A license key unlocks the version downloaded from whoships.app; an App Store purchase unlocks the App Store version. Purchases don't move between the two.",
     "smallTerms": "Requires macOS 26 or later and a GitHub account with access to the organization you want to watch. Each person needs their own license. By buying you agree to the <a href=\"/terms/\">Terms</a> and <a href=\"/refunds/\">Refund Policy</a>. Questions: <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
     "js": {

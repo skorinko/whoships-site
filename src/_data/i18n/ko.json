@@ -29,7 +29,7 @@
   "cta": {
     "download": "Mac용 다운로드",
     "pricing": "€19.99 한 번 결제 · 가격",
-    "note": "내 조직으로 14일 동안 무료로 사용한 뒤 한 번만 구입하면 됩니다. 구독이 아닙니다. macOS 26 이상이 필요합니다. Mac App Store에도 곧 출시됩니다.",
+    "note": "내 조직으로 14일 동안 무료로 사용한 뒤 한 번만 구입하면 됩니다. 구독이 아닙니다. macOS 26 이상이 필요합니다. Mac App Store에서도 받을 수 있습니다.",
     "appStoreAlt": "Mac App Store에서 다운로드",
     "bandTitle": "조직의 맥박을 데스크탑에서 확인하세요",
     "bandText": "Whoships를 다운로드하고 계정 없이 샘플 데이터로 바로 체험해 보세요. 내 조직은 14일 동안 무료로 지켜볼 수 있습니다."
@@ -172,7 +172,7 @@
     ],
     "waysTitle": "두 가지 구입 방법",
     "wayWeb": "<strong>이 웹사이트에서</strong>: whoships.app에서 Whoships를 다운로드해 14일 동안 사용해 보고, 라이선스 키로 잠금을 해제합니다. 주문 절차는 온라인 리셀러인 Paddle.com이 진행하며, Paddle.com이 이 주문의 판매 주체(Merchant of Record)입니다.",
-    "wayStore": "<strong>Mac App Store에서</strong>(곧 출시): Whoships를 무료로 다운로드하고 14일 체험을 시작한 뒤 앱 안에서 Whoships Lifetime을 구입합니다. 결제는 Apple이 처리하며, 가족 공유로 공유할 수 있습니다.",
+    "wayStore": "<strong>Mac App Store에서</strong>: Whoships를 무료로 다운로드하고 14일 체험을 시작한 뒤 앱 안에서 Whoships Lifetime을 구입합니다. 결제는 Apple이 처리하며, 가족 공유로 공유할 수 있습니다.",
     "smallKeys": "라이선스 키는 whoships.app에서 다운로드한 버전의 잠금을 해제하고, App Store 구입은 App Store 버전의 잠금을 해제합니다. 두 버전 간에 구입 내역은 이전되지 않습니다.",
     "smallTerms": "macOS 26 이상과 지켜보려는 조직에 접근할 수 있는 GitHub 계정이 필요합니다. 라이선스는 사람마다 하나씩 필요합니다. 구입하면 <a href=\"/terms/\">이용 약관</a> 및 <a href=\"/refunds/\">환불 정책</a>에 동의하는 것으로 간주됩니다. 문의: <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
     "js": {

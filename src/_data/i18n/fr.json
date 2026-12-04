@@ -29,7 +29,7 @@
   "cta": {
     "download": "Télécharger pour Mac",
     "pricing": "€19.99 une fois · Tarifs",
-    "note": "Gratuit pendant 14 jours avec votre propre organisation, puis un achat unique. Sans abonnement. Nécessite macOS 26 ou version ultérieure. Bientôt sur le Mac App Store.",
+    "note": "Gratuit pendant 14 jours avec votre propre organisation, puis un achat unique. Sans abonnement. Nécessite macOS 26 ou version ultérieure. Aussi sur le Mac App Store.",
     "appStoreAlt": "Télécharger dans le Mac App Store",
     "bandTitle": "Le pouls de votre organisation sur votre bureau",
     "bandText": "Téléchargez Whoships et essayez-le tout de suite avec des données d’exemple, sans compte. Suivez votre propre organisation gratuitement pendant 14 jours."
@@ -172,7 +172,7 @@
     ],
     "waysTitle": "Deux façons d’acheter",
     "wayWeb": "<strong>Sur ce site</strong> : téléchargez Whoships depuis whoships.app, essayez-le pendant 14 jours et débloquez-le avec une clé de licence. Notre processus de commande est géré par notre revendeur en ligne Paddle.com, qui est le Merchant of Record (vendeur officiel) de ces commandes.",
-    "wayStore": "<strong>Sur le Mac App Store</strong> (bientôt) : téléchargez Whoships gratuitement, lancez l’essai de 14 jours et achetez Whoships Lifetime dans l’app. Apple gère ce paiement, et l’achat peut être partagé via le Partage familial.",
+    "wayStore": "<strong>Sur le Mac App Store</strong> : téléchargez Whoships gratuitement, lancez l’essai de 14 jours et achetez Whoships Lifetime dans l’app. Apple gère ce paiement, et l’achat peut être partagé via le Partage familial.",
     "smallKeys": "Une clé de licence débloque la version téléchargée sur whoships.app ; un achat sur l’App Store débloque la version App Store. Les achats ne passent pas de l’une à l’autre.",
     "smallTerms": "Nécessite macOS 26 ou version ultérieure et un compte GitHub ayant accès à l’organisation que vous voulez suivre. Chaque personne a besoin de sa propre licence. En achetant, vous acceptez les <a href=\"/terms/\">Conditions</a> et la <a href=\"/refunds/\">Politique de remboursement</a>. Questions : <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
     "js": {

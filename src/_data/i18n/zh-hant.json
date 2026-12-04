@@ -29,7 +29,7 @@
   "cta": {
     "download": "下載 Mac 版",
     "pricing": "一次性 €19.99 · 價格",
-    "note": "使用你自己的組織可免費試用 14 天，之後一次性購買。無需訂閱。需要 macOS 26 或以上版本。即將在 Mac App Store 上架。",
+    "note": "使用你自己的組織可免費試用 14 天，之後一次性購買。無需訂閱。需要 macOS 26 或以上版本。也可在 Mac App Store 取得。",
     "appStoreAlt": "從 Mac App Store 下載",
     "bandTitle": "在桌面上掌握組織的脈動",
     "bandText": "下載 Whoships，不需要帳號，立即用範例資料試用。關注你自己的組織可免費使用 14 天。"
@@ -172,7 +172,7 @@
     ],
     "waysTitle": "兩種購買方式",
     "wayWeb": "<strong>透過本網站</strong>：從 whoships.app 下載 Whoships，試用 14 天，然後用授權金鑰解鎖。訂購流程由我們的線上經銷商 Paddle.com 處理，Paddle.com 是這些訂單的登記商家（Merchant of Record）。",
-    "wayStore": "<strong>透過 Mac App Store</strong>（即將推出）：免費下載 Whoships，開始 14 天試用，並在 App 內購買 Whoships Lifetime。該筆付款由 Apple 處理，並可透過「家人共享」與家人共用。",
+    "wayStore": "<strong>透過 Mac App Store</strong>：免費下載 Whoships，開始 14 天試用，並在 App 內購買 Whoships Lifetime。該筆付款由 Apple 處理，並可透過「家人共享」與家人共用。",
     "smallKeys": "授權金鑰用於解鎖從 whoships.app 下載的版本；在 App Store 購買則解鎖 App Store 版本。兩者之間的購買無法互相轉移。",
     "smallTerms": "需要 macOS 26 或以上版本，以及一個可存取你要關注之組織的 GitHub 帳號。每人需要各自的授權。購買即表示你同意<a href=\"/terms/\">條款</a>和<a href=\"/refunds/\">退款政策</a>。如有疑問：<a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>。",
     "js": {
