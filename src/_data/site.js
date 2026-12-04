@@ -46,7 +46,7 @@ const site = {
   appStoreId: "6835878917",
   // Add pt=<provider ID> once the app is live: without it analytics.js can't add ct= campaign tokens.
   appStoreUrl: "https://apps.apple.com/app/id6835878917?mt=12",
-  appStoreLive: true, // the App Store version is live (since 1.0.18): shows badges and adds the listing to structured data
+  appStoreLive: false, // App Store badges and the listing in structured data. Off by choice: the App Store version is live (since 1.0.18), but the site sends people to the dmg
   supportEmail: "macapps.support@icloud.com",
   author: "Dmitry Skorinko",
   locales,
