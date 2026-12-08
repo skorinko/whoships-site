@@ -4,6 +4,7 @@ h1: See every pull request waiting for your review, across an organization
 short: PRs waiting for your review
 description: "Four ways to find every GitHub pull request waiting for your review in one organization, including team requests, from search filters to a Mac widget."
 layout: article.njk
+order: 1
 updated: 2026-11-20
 faqItems:
   - ["How do I find pull requests where my review is requested on GitHub?", "Search for <code>is:pr is:open review-requested:@me</code>, or open github.com/pulls/review-requested. Add <code>org:your-org</code> to limit it to one organization."]

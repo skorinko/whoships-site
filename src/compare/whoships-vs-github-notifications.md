@@ -4,6 +4,7 @@ h1: Whoships vs GitHub's own dashboard and notifications
 short: Whoships vs GitHub's own tools
 description: "What GitHub's Pull requests dashboard, notifications and GitHub Desktop already do for free, and what Whoships adds on the Mac for a whole organization."
 layout: article.njk
+order: 3
 updated: 2026-11-20
 faqItems:
   - ["Does GitHub have a dashboard for my pull requests?", "Yes. The Pull requests dashboard at github.com/pulls, generally available since July 2026, shows review requests, your PRs that need fixing and those ready to merge."]

@@ -2,8 +2,9 @@
 title: "Why Did My GitHub Actions Run Fail? Quick Diagnosis"
 h1: Why did my GitHub Actions run fail?
 short: Why GitHub Actions failed
-description: "How to find the reason a GitHub Actions run failed fast: read the failed step, the end of the log, and spot common causes like timeouts, disk and flaky tests."
+description: "Find why a GitHub Actions run failed, fast: read the failed step and the end of the log, and spot common causes like timeouts, disk and flaky tests."
 layout: article.njk
+order: 4
 updated: 2026-11-20
 faqItems:
   - ["Where is the error in a GitHub Actions log?", "Open the failed run, click the failed job, and expand the step with the red cross. The error is almost always in the last 20 to 50 lines of that step."]

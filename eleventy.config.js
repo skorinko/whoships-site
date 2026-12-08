@@ -76,13 +76,20 @@ function jsonld({ locale, t, title, description, url, schema = [], faq, crumbs, 
 }
 
 export default function (cfg) {
+  // A translation sorts where its English original does (`order` in the English front matter).
+  const orderOf = (api, item) => {
+    if (item.data.order != null) return item.data.order;
+    const en = api.getAll().find((p) => p.data.pageKey === item.data.pageKey && p.data.locale && p.data.locale.code === "en");
+    return (en && en.data.order) ?? 99;
+  };
+
   // One collection per article section ("guides", "compare", "for", "glossary"), every locale in it;
   // the inLocale filter picks one language. Ordered by `order` in front matter, then title.
   for (const section of sections) {
     cfg.addCollection(section, (api) =>
       api.getFilteredByGlob("src/**/*.md")
         .filter((p) => { const a = fromPath(p.inputPath); return a && a.section === section; })
-        .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99) || String(a.data.title).localeCompare(String(b.data.title))));
+        .sort((a, b) => orderOf(api, a) - orderOf(api, b) || String(a.data.title).localeCompare(String(b.data.title))));
   }
   cfg.addFilter("inLocale", (items, code) => (items || []).filter((p) => p.data.locale && p.data.locale.code === code));
 

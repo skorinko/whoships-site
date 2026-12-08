@@ -4,6 +4,7 @@ h1: Add GitHub widgets to your Mac desktop
 short: Add GitHub widgets on Mac
 description: "Step by step: put GitHub pull requests, reviews and CI on your Mac desktop with widgets, pick what each shows, and three layouts for different roles."
 layout: article.njk
+order: 2
 updated: 2026-11-20
 faqItems:
   - ["Does GitHub have a Mac widget?", "No. GitHub's own Mac app, GitHub Desktop, is a Git client without widgets. Whoships adds Mac widgets for one GitHub organization."]

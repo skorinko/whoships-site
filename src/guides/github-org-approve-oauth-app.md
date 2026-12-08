@@ -4,6 +4,7 @@ h1: Get your GitHub organization to approve an OAuth app
 short: Org approval for OAuth apps
 description: "Why an OAuth app sees no private repos in your GitHub organization, how to request approval, how an owner approves it, and what the app can read."
 layout: article.njk
+order: 5
 updated: 2026-11-20
 faqItems:
   - ["Why can't an OAuth app see my organization's private repositories?", "The organization has OAuth app access restrictions turned on. Until an owner approves the app, it can only see public data, and GitHub doesn't report an error."]
