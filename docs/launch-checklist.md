@@ -118,8 +118,8 @@ No Whoships posts. Keep the daily routine below going for both apps.
 - [ ] MacStories (John Voorhees): one personal email with a license key (they only cover apps they've
       tested). Six Colors (Jason Snell): optional. Skip consumer news sites; a GitHub dashboard isn't
       their beat.
-- [ ] Issue keys with `tools/license.sh issue --email …` (Whoships repo); log each in
-      press-contacts.md.
+- [ ] Issue keys with `node tools/comp-key.mjs --env live --app whoships --outlet "…" --email …` in
+      `~/Workers/license-worker`; send the key in the pitch itself.
 - [ ] Daily routine.
 
 ## Thu 21 – Fri 22 Jan: release freeze and dry run

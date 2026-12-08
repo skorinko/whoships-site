@@ -91,6 +91,6 @@ Facts must match `src/_data/site.js`, the FAQ and the app's README.
 > "Try with sample data" shows everything without connecting a real organization. Happy to answer
 > anything.
 
-Issue the key with `tools/license.sh issue --email <their email>` in the Whoships repo. It's signed
-on your Mac and not recorded in the license Worker (`comp-key.mjs` there is Mailkin-only), so log
-every key you send in press-contacts.md.
+Issue the key through the license Worker, so it's recorded as a press key and never counts as a
+sale: `node tools/comp-key.mjs --env live --app whoships --outlet "…" --email …` in
+`~/Workers/license-worker` (add `--send` to email it with the Whoships license email).

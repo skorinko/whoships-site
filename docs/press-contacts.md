@@ -13,8 +13,9 @@ Newsletters, launch platforms, lists and press for the January 2027 launch (see
   that forbid tracking parameters (AlternativeTo, awesome-mac, awesome-macOS, awesome-devops) get the
   clean URL.
 - Fill in **Status**: `sent DD.MM`, `replied`, `key sent`, `covered <link>`, `declined`.
-- Keys: `tools/license.sh issue --email …` in the Whoships repo. They aren't recorded in the license
-  Worker (its comp tool is Mailkin-only), so log each one here.
+- Keys: `node tools/comp-key.mjs --env live --app whoships --outlet "…" --email …` in
+  `~/Workers/license-worker`. It's recorded as a press key (`--list` shows them) and reported to
+  PostHog as `comp_key_issued`, never as a sale.
 
 ## Free routes
 
