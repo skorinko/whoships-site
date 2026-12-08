@@ -12,7 +12,6 @@
   },
 }
 ---
-{%- set enOnly = ' hreflang="en"' if locale.code != 'en' else '' -%}
 <section class="hero">
   <img class="icon" src="/assets/icon.png" alt="{{ t.home.iconAlt }}" width="128" height="128">
   <h1>{{ t.home.h1 }}</h1>
@@ -46,7 +45,7 @@
 <p class="center muted">{{ t.home.watchersText }}</p>
 <ul class="pill-grid">
   {%- for w in watchers %}
-  <li><a href="/watchers/{{ w.slug }}/"{{ enOnly | safe }}>{{ t.watcherNames[w.key] }}</a></li>
+  <li><a href="{{ locale.prefix }}/watchers/{{ w.slug }}/">{{ t.watcherNames[w.key] }}</a></li>
   {%- endfor %}
 </ul>
 

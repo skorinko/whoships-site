@@ -30,7 +30,7 @@ faqItems:
 | Reviews requested from you and your teams | Yes, on the web | Yes, widget and menu bar, every 3 minutes |
 | Your PRs with failed CI | Yes | Yes, with the reason (tests, lint, timeout, out of disk…) |
 | Lives on the Mac desktop | No | Widgets, menu bar, full-desktop dashboard |
-| Red CI on main, force pushes, unreviewed merges across the org | No single view | [Attention](/watchers/stale-pull-requests/) |
+| Red CI on main, force pushes, unreviewed merges across the org | No single view | [Attention](/watchers/red-ci-force-pushes/) |
 | Who is working on what | No | [Who's on what](/watchers/who-is-working-on-what/) |
 | Stale PRs, review bottlenecks, cycle time | No | [Flow health](/watchers/pull-request-cycle-time/) |
 | DORA metrics | No | [Delivery (DORA)](/watchers/dora-metrics/) |

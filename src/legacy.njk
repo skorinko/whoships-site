@@ -9,6 +9,8 @@
     { from: "privacy.html", to: "/privacy/" },
     { from: "terms.html", to: "/terms/" },
     { from: "refunds.html", to: "/refunds/" },
+    // The Attention watcher's first URL (renamed 2026-12-08: stale PRs are Flow health's).
+    { from: "watchers/stale-pull-requests/index.html", to: "/watchers/red-ci-force-pushes/" },
   ],
   permalink: (d) => `/${d.old.from}`,
   layout: false,
@@ -19,7 +21,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Whoships</title>
+<title>Whoships: this page moved</title>
 <meta name="description" content="This page moved to {{ site.url }}{{ old.to }}">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="{{ site.url }}{{ old.to }}">

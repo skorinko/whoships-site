@@ -1,7 +1,9 @@
 // Whoships website. Source in src/, output in _site/ (deployed to GitHub Pages by .github/workflows/pages.yml).
 // Files served as they are: assets/, appcast.xml (Sparkle update feed, written by Whoships/tools/release-direct.sh),
 // CNAME, and static/ (copied to the site root).
+import { existsSync } from "node:fs";
 import site from "./src/_data/site.js";
+import { sections, fromPath } from "./src/_lib/articles.js";
 
 const strip = (html) => String(html).replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 
@@ -74,6 +76,25 @@ function jsonld({ locale, t, title, description, url, schema = [], faq, crumbs, 
 }
 
 export default function (cfg) {
+  // One collection per article section ("guides", "compare", "for", "glossary"), every locale in it;
+  // the inLocale filter picks one language. Ordered by `order` in front matter, then title.
+  for (const section of sections) {
+    cfg.addCollection(section, (api) =>
+      api.getFilteredByGlob("src/**/*.md")
+        .filter((p) => { const a = fromPath(p.inputPath); return a && a.section === section; })
+        .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99) || String(a.data.title).localeCompare(String(b.data.title))));
+  }
+  cfg.addFilter("inLocale", (items, code) => (items || []).filter((p) => p.data.locale && p.data.locale.code === code));
+
+  // Widget image for a watcher page: the locale's own render when it exists, else the English one.
+  const watcherImage = (code, key, mode) => {
+    for (const dir of [`watchers/${code}`, "watchers/en", "watchers"]) {
+      if (existsSync(`assets/${dir}/${key}-${mode}.webp`)) return `/assets/${dir}/${key}-${mode}.webp`;
+    }
+    return `/assets/watchers/${key}-${mode}.webp`;
+  };
+  cfg.addGlobalData("watcherImage", () => watcherImage);
+
   cfg.addPassthroughCopy("assets");
   cfg.addPassthroughCopy("appcast.xml");
   cfg.addPassthroughCopy("CNAME");

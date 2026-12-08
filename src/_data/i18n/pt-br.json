@@ -24,7 +24,9 @@
     "refunds": "Política de reembolso",
     "privacy": "Política de privacidade",
     "languageLabel": "Idioma",
-    "trademark": "GitHub é uma marca registrada da GitHub, Inc. O Whoships não é afiliado ao GitHub."
+    "trademark": "GitHub é uma marca registrada da GitHub, Inc. O Whoships não é afiliado ao GitHub.",
+    "useCases": "Use cases",
+    "glossary": "Glossary"
   },
   "cta": {
     "download": "Baixar para Mac",
@@ -37,13 +39,34 @@
   "facts": {
     "title": "O Whoships em resumo",
     "rows": [
-      ["O que é", "Um app para Mac que deixa à sua frente os pull requests, reviews, CI, segurança e entregas de uma organização do GitHub."],
-      ["Monitores", "Precisa de mim, Estou esperando, Atenção, Quem faz o quê, Repos ativos, Pessoas ativas, Saúde do fluxo, Entrega (DORA), Segurança e Saúde do CI. Eles atualizam a cada 3, 15 ou 60 minutos."],
-      ["Onde aparece", "Widgets na mesa em todos os tamanhos, a barra de menus, um painel que ocupa a mesa inteira e notificações."],
-      ["Preço", "Os dados de exemplo são sempre grátis. Acompanhar a sua própria organização é grátis por 14 dias; depois, €19.99 / US$19.99 uma única vez. Sem assinatura."],
-      ["Requisitos", "macOS 26 ou posterior e uma conta do GitHub com acesso à organização no github.com."],
-      ["Privacidade", "Só o app se comunica com o GitHub. Seu login fica nas Chaves do seu Mac e seus dados do GitHub ficam no seu Mac. O app envia estatísticas de uso anônimas, sem nenhum dado do GitHub, que você pode desativar."],
-      ["Idiomas", "Inglês, alemão, espanhol, francês, italiano, japonês, coreano, português (Brasil e Portugal) e chinês (simplificado e tradicional)."]
+      [
+        "O que é",
+        "Um app para Mac que deixa à sua frente os pull requests, reviews, CI, segurança e entregas de uma organização do GitHub."
+      ],
+      [
+        "Monitores",
+        "Precisa de mim, Estou esperando, Atenção, Quem faz o quê, Repos ativos, Pessoas ativas, Saúde do fluxo, Entrega (DORA), Segurança e Saúde do CI. Eles atualizam a cada 3, 15 ou 60 minutos."
+      ],
+      [
+        "Onde aparece",
+        "Widgets na mesa em todos os tamanhos, a barra de menus, um painel que ocupa a mesa inteira e notificações."
+      ],
+      [
+        "Preço",
+        "Os dados de exemplo são sempre grátis. Acompanhar a sua própria organização é grátis por 14 dias; depois, €19.99 / US$19.99 uma única vez. Sem assinatura."
+      ],
+      [
+        "Requisitos",
+        "macOS 26 ou posterior e uma conta do GitHub com acesso à organização no github.com."
+      ],
+      [
+        "Privacidade",
+        "Só o app se comunica com o GitHub. Seu login fica nas Chaves do seu Mac e seus dados do GitHub ficam no seu Mac. O app envia estatísticas de uso anônimas, sem nenhum dado do GitHub, que você pode desativar."
+      ],
+      [
+        "Idiomas",
+        "Inglês, alemão, espanhol, francês, italiano, japonês, coreano, português (Brasil e Portugal) e chinês (simplificado e tradicional)."
+      ]
     ]
   },
   "breadcrumbHome": "Início",
@@ -70,18 +93,48 @@
     "shotDashboardAlt": "O painel do Whoships na mesa: cards do que precisa de você, atenção, segurança, saúde do CI, saúde do fluxo e entrega",
     "shotWidgetsAlt": "Widgets do Whoships na mesa do Mac",
     "cards": [
-      ["O que precisa de você", "Reviews solicitados a você, seus PRs com CI falhando e o motivo, conflitos de merge e PRs prontos para o merge."],
-      ["O que está pegando fogo", "CI vermelho na main, force pushes e pushes diretos em branches protegidos, merges sem review, hotfixes em produção."],
-      ["Quem faz o quê", "Os branches, PRs abertos, tickets e entregas de cada pessoa, além dos repositórios e das pessoas mais ativos."],
-      ["Para tech leads e CTOs", "Saúde do fluxo, métricas de entrega DORA, alertas de segurança e saúde do CI, de PRs parados a workflows instáveis."],
-      ["Feito para o Mac", "Widgets em todos os tamanhos, resumo na barra de menus, painel na mesa inteira, notificações, modo claro e escuro."],
-      ["Privado", "O Whoships lê a sua organização direto do GitHub. Seu login fica nas Chaves e seus dados do GitHub ficam no seu Mac."]
+      [
+        "O que precisa de você",
+        "Reviews solicitados a você, seus PRs com CI falhando e o motivo, conflitos de merge e PRs prontos para o merge."
+      ],
+      [
+        "O que está pegando fogo",
+        "CI vermelho na main, force pushes e pushes diretos em branches protegidos, merges sem review, hotfixes em produção."
+      ],
+      [
+        "Quem faz o quê",
+        "Os branches, PRs abertos, tickets e entregas de cada pessoa, além dos repositórios e das pessoas mais ativos."
+      ],
+      [
+        "Para tech leads e CTOs",
+        "Saúde do fluxo, métricas de entrega DORA, alertas de segurança e saúde do CI, de PRs parados a workflows instáveis."
+      ],
+      [
+        "Feito para o Mac",
+        "Widgets em todos os tamanhos, resumo na barra de menus, painel na mesa inteira, notificações, modo claro e escuro."
+      ],
+      [
+        "Privado",
+        "O Whoships lê a sua organização direto do GitHub. Seu login fica nas Chaves e seus dados do GitHub ficam no seu Mac."
+      ]
     ],
     "whereTitle": "Três lugares para ver tudo",
     "where": [
-      ["Painel na mesa", "Cards preenchem a sua mesa atrás das janelas, do mais urgente para o menos urgente.", "dashboard"],
-      ["Widgets", "Do pequeno ao extragrande, cada um mostra o monitor que você escolher ou o que estiver mais urgente.", "widgets"],
-      ["Barra de menus", "O número de coisas que precisam de você, a um clique das listas completas.", "menubar"]
+      [
+        "Painel na mesa",
+        "Cards preenchem a sua mesa atrás das janelas, do mais urgente para o menos urgente.",
+        "dashboard"
+      ],
+      [
+        "Widgets",
+        "Do pequeno ao extragrande, cada um mostra o monitor que você escolher ou o que estiver mais urgente.",
+        "widgets"
+      ],
+      [
+        "Barra de menus",
+        "O número de coisas que precisam de você, a um clique das listas completas.",
+        "menubar"
+      ]
     ],
     "watchersTitle": "Dez monitores para a sua organização",
     "watchersText": "Cada monitor responde a uma pergunta sobre a sua organização e se atualiza no seu próprio ritmo.",
@@ -103,15 +156,36 @@
       "image": "widgets",
       "imageAlt": "Widgets do Whoships na mesa do Mac: Precisa de mim, Atenção, Saúde do fluxo, Segurança e Saúde do CI",
       "sections": [
-        ["O que um widget do GitHub pode mostrar?", "<p>Cada widget mostra um monitor: Precisa de mim, Estou esperando, Atenção, Quem faz o quê, Repos ativos, Pessoas ativas, Saúde do fluxo, Entrega (DORA), Segurança ou Saúde do CI. Ou escolha Mais urgente, que acompanha o monitor com o item mais grave. O widget extragrande mostra dois monitores lado a lado.</p>"],
-        ["Como adiciono um widget do GitHub ao meu Mac?", "<ol><li><a href=\"/download\" data-track=\"download\" data-placement=\"hub_widgets\">Baixe o Whoships</a>, abra o app e entre com o GitHub, ou escolha Testar com dados de exemplo.</li><li>Clique na mesa com a tecla Control pressionada e escolha Editar Widgets.</li><li>Procure por Whoships e arraste um widget para a mesa.</li><li>Para fixar um widget em um monitor, clique nele com a tecla Control pressionada e escolha Editar “Whoships”.</li></ol>"],
-        ["Os widgets se atualizam sozinhos?", "<p>Sim, sempre que o Whoships atualiza: seus próprios pull requests a cada 3 minutos, a atividade da organização a cada 15 minutos e entrega, segurança e saúde do CI a cada hora. Mantenha o Whoships aberto com Ajustes › Geral › Abrir ao iniciar sessão.</p>"],
-        ["Posso agir sobre uma linha pelo widget?", "<p>Clique em uma linha para abrir o pull request, a execução ou o alerta no GitHub. O botão redondo no canto superior direito troca o widget para o próximo monitor, e o sino adia um item por um dia.</p>"]
+        [
+          "O que um widget do GitHub pode mostrar?",
+          "<p>Cada widget mostra um monitor: Precisa de mim, Estou esperando, Atenção, Quem faz o quê, Repos ativos, Pessoas ativas, Saúde do fluxo, Entrega (DORA), Segurança ou Saúde do CI. Ou escolha Mais urgente, que acompanha o monitor com o item mais grave. O widget extragrande mostra dois monitores lado a lado.</p>"
+        ],
+        [
+          "Como adiciono um widget do GitHub ao meu Mac?",
+          "<ol><li><a href=\"/download\" data-track=\"download\" data-placement=\"hub_widgets\">Baixe o Whoships</a>, abra o app e entre com o GitHub, ou escolha Testar com dados de exemplo.</li><li>Clique na mesa com a tecla Control pressionada e escolha Editar Widgets.</li><li>Procure por Whoships e arraste um widget para a mesa.</li><li>Para fixar um widget em um monitor, clique nele com a tecla Control pressionada e escolha Editar “Whoships”.</li></ol>"
+        ],
+        [
+          "Os widgets se atualizam sozinhos?",
+          "<p>Sim, sempre que o Whoships atualiza: seus próprios pull requests a cada 3 minutos, a atividade da organização a cada 15 minutos e entrega, segurança e saúde do CI a cada hora. Mantenha o Whoships aberto com Ajustes › Geral › Abrir ao iniciar sessão.</p>"
+        ],
+        [
+          "Posso agir sobre uma linha pelo widget?",
+          "<p>Clique em uma linha para abrir o pull request, a execução ou o alerta no GitHub. O botão redondo no canto superior direito troca o widget para o próximo monitor, e o sino adia um item por um dia.</p>"
+        ]
       ],
       "faq": [
-        ["Os widgets são interativos?", "Sim. As linhas abrem no GitHub, o botão de troca muda o monitor e o sino adia um item por um dia, tudo sem abrir o app."],
-        ["Por que meus widgets estão escurecidos?", "O macOS escurece os widgets da mesa enquanto outro app está em primeiro plano. Você pode mudar isso em Ajustes do Sistema › Mesa e Dock › Escurecer widgets na mesa."],
-        ["Os widgets funcionam na Central de Notificações?", "Sim. Adicione-os em Editar Widgets na Central de Notificações, assim como na mesa."]
+        [
+          "Os widgets são interativos?",
+          "Sim. As linhas abrem no GitHub, o botão de troca muda o monitor e o sino adia um item por um dia, tudo sem abrir o app."
+        ],
+        [
+          "Por que meus widgets estão escurecidos?",
+          "O macOS escurece os widgets da mesa enquanto outro app está em primeiro plano. Você pode mudar isso em Ajustes do Sistema › Mesa e Dock › Escurecer widgets na mesa."
+        ],
+        [
+          "Os widgets funcionam na Central de Notificações?",
+          "Sim. Adicione-os em Editar Widgets na Central de Notificações, assim como na mesa."
+        ]
       ]
     },
     "menubar": {
@@ -122,15 +196,36 @@
       "image": "dashboard",
       "imageAlt": "Cards do Whoships para Precisa de mim, Estou esperando e Atenção, como aparecem no popover da barra de menus e no painel",
       "sections": [
-        ["O que a barra de menus mostra?", "<p>O ícone mostra o número de itens em Precisa de mim. O popover lista Precisa de mim, Estou esperando e Atenção, os três monitores que você mais consulta durante o dia. Cada linha abre o pull request ou a execução no GitHub.</p>"],
-        ["Qual a diferença para as notificações do GitHub?", "<p>As notificações do GitHub são um feed de tudo o que aconteceu. O Whoships mostra o estado atual: o que ainda está esperando por você agora, em uma organização, com o motivo da falha de um check. Os itens saem da lista quando são resolvidos.</p>"],
-        ["Ele vai me notificar?", "<p>Se você permitir notificações, o Whoships envia uma para cada item novo a partir do nível de aviso, ou do nível que você escolher. A primeira atualização após abrir o app só registra o que já existe, para que alertas antigos não sejam repetidos.</p>"],
-        ["Como configuro?", "<ol><li><a href=\"/download\" data-track=\"download\" data-placement=\"hub_menubar\">Baixe o Whoships</a> e abra o app.</li><li>Entre com o GitHub e escolha a sua organização.</li><li>O ícone do Whoships aparece na barra de menus. Ative Ajustes › Geral › Abrir ao iniciar sessão para mantê-lo lá.</li></ol>"]
+        [
+          "O que a barra de menus mostra?",
+          "<p>O ícone mostra o número de itens em Precisa de mim. O popover lista Precisa de mim, Estou esperando e Atenção, os três monitores que você mais consulta durante o dia. Cada linha abre o pull request ou a execução no GitHub.</p>"
+        ],
+        [
+          "Qual a diferença para as notificações do GitHub?",
+          "<p>As notificações do GitHub são um feed de tudo o que aconteceu. O Whoships mostra o estado atual: o que ainda está esperando por você agora, em uma organização, com o motivo da falha de um check. Os itens saem da lista quando são resolvidos.</p>"
+        ],
+        [
+          "Ele vai me notificar?",
+          "<p>Se você permitir notificações, o Whoships envia uma para cada item novo a partir do nível de aviso, ou do nível que você escolher. A primeira atualização após abrir o app só registra o que já existe, para que alertas antigos não sejam repetidos.</p>"
+        ],
+        [
+          "Como configuro?",
+          "<ol><li><a href=\"/download\" data-track=\"download\" data-placement=\"hub_menubar\">Baixe o Whoships</a> e abra o app.</li><li>Entre com o GitHub e escolha a sua organização.</li><li>O ícone do Whoships aparece na barra de menus. Ative Ajustes › Geral › Abrir ao iniciar sessão para mantê-lo lá.</li></ol>"
+        ]
       ],
       "faq": [
-        ["O Whoships fica no Dock?", "Só enquanto uma das janelas dele estiver aberta, e só se Ajustes › Geral › Mostrar no Dock estiver ativado. Com as janelas fechadas, o Whoships continua rodando na barra de menus, e os widgets e o painel continuam se atualizando."],
-        ["Ele mostra repositórios pessoais?", "O Whoships acompanha uma organização. Repositórios pessoais fora de uma organização não são incluídos."],
-        ["Quanto da cota da API do GitHub ele usa?", "Cerca de 400 pontos por hora em uma organização típica, bem dentro dos 5.000 por hora do GitHub. As atualizações mais pesadas são pausadas se a cota restante ficar baixa."]
+        [
+          "O Whoships fica no Dock?",
+          "Só enquanto uma das janelas dele estiver aberta, e só se Ajustes › Geral › Mostrar no Dock estiver ativado. Com as janelas fechadas, o Whoships continua rodando na barra de menus, e os widgets e o painel continuam se atualizando."
+        ],
+        [
+          "Ele mostra repositórios pessoais?",
+          "O Whoships acompanha uma organização. Repositórios pessoais fora de uma organização não são incluídos."
+        ],
+        [
+          "Quanto da cota da API do GitHub ele usa?",
+          "Cerca de 400 pontos por hora em uma organização típica, bem dentro dos 5.000 por hora do GitHub. As atualizações mais pesadas são pausadas se a cota restante ficar baixa."
+        ]
       ]
     },
     "dashboard": {
@@ -141,15 +236,36 @@
       "image": "dashboard",
       "imageAlt": "O painel na mesa do Whoships: cards de Precisa de mim, Atenção, Segurança, Saúde do CI, Saúde do fluxo e Entrega sobre o papel de parede",
       "sections": [
-        ["Como funciona o painel na mesa?", "<p>O Whoships coloca uma janela sem bordas em cada tela, no nível da mesa, como um papel de parede ao vivo. Os cards preenchem a tela em colunas, ordenados por urgência ou na ordem que você escolher. Suas janelas continuam por cima dele.</p>"],
-        ["Posso clicar nos cards?", "<p>Escolha se o painel fica acima dos ícones da mesa, onde as linhas são clicáveis e abrem no GitHub, ou abaixo deles, só para visualização. Abra a lista completa de qualquer card para filtrá-la ou adiar itens.</p>"],
-        ["Quais cards ele pode mostrar?", "<p>Qualquer um dos dez monitores: Precisa de mim, Estou esperando, Atenção, Quem faz o quê, Repos ativos, Pessoas ativas, Saúde do fluxo, Entrega (DORA), Segurança e Saúde do CI. Oculte os que você não precisa.</p>"],
-        ["Como ativo o painel?", "<ol><li><a href=\"/download\" data-track=\"download\" data-placement=\"hub_dashboard\">Baixe o Whoships</a> e entre, ou teste com dados de exemplo.</li><li>Clique no ícone do Whoships na barra de menus.</li><li>Ative Painel na mesa.</li></ol>"]
+        [
+          "Como funciona o painel na mesa?",
+          "<p>O Whoships coloca uma janela sem bordas em cada tela, no nível da mesa, como um papel de parede ao vivo. Os cards preenchem a tela em colunas, ordenados por urgência ou na ordem que você escolher. Suas janelas continuam por cima dele.</p>"
+        ],
+        [
+          "Posso clicar nos cards?",
+          "<p>Escolha se o painel fica acima dos ícones da mesa, onde as linhas são clicáveis e abrem no GitHub, ou abaixo deles, só para visualização. Abra a lista completa de qualquer card para filtrá-la ou adiar itens.</p>"
+        ],
+        [
+          "Quais cards ele pode mostrar?",
+          "<p>Qualquer um dos dez monitores: Precisa de mim, Estou esperando, Atenção, Quem faz o quê, Repos ativos, Pessoas ativas, Saúde do fluxo, Entrega (DORA), Segurança e Saúde do CI. Oculte os que você não precisa.</p>"
+        ],
+        [
+          "Como ativo o painel?",
+          "<ol><li><a href=\"/download\" data-track=\"download\" data-placement=\"hub_dashboard\">Baixe o Whoships</a> e entre, ou teste com dados de exemplo.</li><li>Clique no ícone do Whoships na barra de menus.</li><li>Ative Painel na mesa.</li></ol>"
+        ]
       ],
       "faq": [
-        ["Funciona com várias telas?", "Sim. O painel aparece em cada tela, atrás das suas janelas."],
-        ["Ele deixa o Mac mais lento?", "Não. O painel só é redesenhado quando o Whoships atualiza. A busca de dados acontece em segundo plano, em horários programados."],
-        ["Ele substitui um painel de TV para a equipe?", "É uma visão pessoal no seu próprio Mac. Para uma tela compartilhada, rode o Whoships no Mac conectado à tela e ative o painel na mesa."]
+        [
+          "Funciona com várias telas?",
+          "Sim. O painel aparece em cada tela, atrás das suas janelas."
+        ],
+        [
+          "Ele deixa o Mac mais lento?",
+          "Não. O painel só é redesenhado quando o Whoships atualiza. A busca de dados acontece em segundo plano, em horários programados."
+        ],
+        [
+          "Ele substitui um painel de TV para a equipe?",
+          "É uma visão pessoal no seu próprio Mac. Para uma tela compartilhada, rode o Whoships no Mac conectado à tela e ative o painel na mesa."
+        ]
       ]
     }
   },
@@ -163,12 +279,30 @@
     "tryFirst": "O download é grátis: comece o teste de 14 dias no app assim que escolher a sua organização. Os dados de exemplo são sempre grátis, sem precisar de conta do GitHub.",
     "downloadLink": "<a href=\"/download\" data-track=\"download\" data-placement=\"buy_page\">Baixar o Whoships para Mac</a> (macOS 26 ou posterior)",
     "cards": [
-      ["14 dias grátis", "O teste começa quando você escolhe acompanhar a sua própria organização, com todos os recursos incluídos. Não é preciso cartão para começar."],
-      ["O que você recebe", "Uma chave de licença do Whoships Lifetime, enviada por e-mail logo após a compra. Cole-a no Whoships para continuar acompanhando a sua organização depois do teste."],
-      ["Tudo incluído", "Todos os dez monitores: o que precisa de você, atenção, quem faz o quê, saúde do fluxo, entrega DORA, segurança e saúde do CI."],
-      ["Todos os seus Macs", "Use a sua licença em todos os Macs que você usa pessoalmente."],
-      ["Atualizações incluídas", "Todas as atualizações do Whoships 1 estão incluídas e chegam pelo próprio app."],
-      ["Reembolso em 14 dias", "Não ficou satisfeito? Receba o reembolso total em até 14 dias após a compra. Veja a <a href=\"/refunds/\">Política de reembolso</a>."]
+      [
+        "14 dias grátis",
+        "O teste começa quando você escolhe acompanhar a sua própria organização, com todos os recursos incluídos. Não é preciso cartão para começar."
+      ],
+      [
+        "O que você recebe",
+        "Uma chave de licença do Whoships Lifetime, enviada por e-mail logo após a compra. Cole-a no Whoships para continuar acompanhando a sua organização depois do teste."
+      ],
+      [
+        "Tudo incluído",
+        "Todos os dez monitores: o que precisa de você, atenção, quem faz o quê, saúde do fluxo, entrega DORA, segurança e saúde do CI."
+      ],
+      [
+        "Todos os seus Macs",
+        "Use a sua licença em todos os Macs que você usa pessoalmente."
+      ],
+      [
+        "Atualizações incluídas",
+        "Todas as atualizações do Whoships 1 estão incluídas e chegam pelo próprio app."
+      ],
+      [
+        "Reembolso em 14 dias",
+        "Não ficou satisfeito? Receba o reembolso total em até 14 dias após a compra. Veja a <a href=\"/refunds/\">Política de reembolso</a>."
+      ]
     ],
     "waysTitle": "Duas formas de comprar",
     "wayWeb": "<strong>Por este site</strong>: baixe o Whoships em whoships.app, teste por 14 dias e desbloqueie com uma chave de licença. Nosso processo de pedidos é conduzido pela nossa revendedora on-line Paddle.com, que é a Merchant of Record (vendedora oficial) desses pedidos.",
@@ -189,17 +323,50 @@
     "h1": "Suporte",
     "intro": "Dúvidas, problemas ou ideias: escreva para <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>. Informe a sua versão do macOS e o que você está vendo.",
     "sections": [
-      ["Primeiros passos", "<ol class=\"steps\"><li>Abra o Whoships. Na janela de boas-vindas, clique em <strong>Entrar com o GitHub</strong>, copie o código, cole-o na página do GitHub que se abre e clique em <strong>Authorize</strong>. Ou teste tudo antes com <strong>Testar com dados de exemplo</strong>.</li><li>Escolha a organização que quer acompanhar.</li><li>Adicione widgets: clique na mesa com a tecla Control pressionada, escolha <strong>Editar Widgets</strong>, procure por <strong>Whoships</strong> e arraste um widget para a mesa.</li><li>Para o painel na mesa inteira, clique no ícone do Whoships na barra de menus e ative <strong>Painel na mesa</strong>.</li></ol>"],
-      ["“Esperando a sua organização aprovar o Whoships”", "<p>Muitas organizações só deixam apps aprovados lerem seus dados privados. Nesse caso, o Whoships não mostra nada em vez de mostrar resultados errados ou vazios. Na tela de espera, clique em <strong>Abrir o Whoships no GitHub</strong> para solicitar acesso e envie a um owner da organização a mensagem pronta de <strong>Copiar mensagem para um owner</strong>. Os owners aprovam em Organization settings › Third-party access › OAuth app policy. O Whoships verifica a cada dois minutos e começa sozinho. Um token de acesso pessoal não depende dessa aprovação, se você preferir.</p>"],
-      ["Entrar com um token de acesso pessoal", "<p>Na janela de boas-vindas, escolha <strong>Usar um token</strong>. Crie um token clássico com os escopos <code>repo</code>, <code>read:org</code> e <code>read:user</code>. Se a sua organização usa login único (SSO), clique em <strong>Configure SSO</strong> ao lado do token no GitHub e autorize a organização.</p>"],
-      ["Widgets", "<ul><li>Cada card de widget tem um botão redondo de troca no canto superior direito que mostra a próxima lista. Para fixar um widget em uma lista, clique nele com a tecla Control pressionada e escolha <strong>Editar “Whoships”</strong>.</li><li>Os widgets se atualizam quando o Whoships atualiza, então mantenha o app aberto: Ajustes › Geral › <strong>Abrir ao iniciar sessão</strong>.</li><li>O macOS escurece os widgets da mesa enquanto outro app está em primeiro plano; isso é controlado em Ajustes do Sistema › Mesa e Dock › <strong>Escurecer widgets na mesa</strong>.</li></ul>"],
-      ["Com que frequência ele atualiza", "<p>Seus próprios PRs a cada 3 minutos, a atividade da org a cada 15 minutos e entrega, segurança e saúde do CI a cada hora, bem dentro do limite por hora da API do GitHub. Clique no botão de atualizar para atualizar agora.</p>"],
-      ["Alguns cards dizem “requer acesso de admin da org”", "<p>Runners auto-hospedados e colaboradores externos exigem acesso de admin da organização, o faturamento exige acesso de owner ou de billing manager, e os alertas de segurança exigem que os recursos estejam ativados e que você tenha acesso a eles. O Whoships mostra todo o resto e indica o que não conseguiu ler.</p>"],
-      ["Teste gratuito e compra", "<p>Os dados de exemplo são sempre grátis: escolha <strong>Testar com dados de exemplo</strong> para ver uma organização fictícia, sem precisar de conta do GitHub. Com a sua própria organização, o Whoships oferece um <strong>teste gratuito de 14 dias</strong> logo depois que você a escolhe. Após o teste, a compra única <strong>Whoships Lifetime</strong> mantém tudo funcionando, sem assinatura. Até lá, a barra de menus e os widgets pedem que você compre e nada é lido do GitHub. Veja o <a href=\"{p}/buy/\">Preço</a>.</p>"],
-      ["Chaves de licença (compradas em whoships.app)", "<ul><li><strong>Desbloquear:</strong> abra o Whoships, clique em <strong>Desbloquear</strong>, cole a chave de licença do e-mail da compra e clique em <strong>Ativar</strong>.</li><li><strong>Outro Mac:</strong> digite a mesma chave em todos os Macs que você usa pessoalmente.</li><li><strong>Perdeu a sua chave?</strong> Envie um e-mail do endereço usado na compra e nós a reenviaremos.</li><li><strong>Reembolsos</strong> em até 14 dias: veja a <a href=\"/refunds/\">Política de reembolso</a>.</li></ul>"],
-      ["Compras na App Store", "<p>Comprou na Mac App Store? Em outro Mac, ou depois de reinstalar, abra Ajustes › Conta e clique em <strong>Restaurar compras</strong>. O teste e o Whoships Lifetime pertencem à sua Conta Apple, então o teste só pode ser feito uma vez. Para reembolsos, use <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>, já que a Apple cuida dos pagamentos da App Store.</p>"],
-      ["Sair", "<p>Ajustes › Conta › <strong>Sair</strong> apaga o seu login e todos os dados obtidos do seu Mac. Para revogar também o acesso do Whoships no GitHub, abra GitHub › Settings › Applications.</p>"],
-      ["Remover o Whoships", "<p>Saia primeiro se quiser apagar os dados do app, depois encerre o Whoships e mova-o para a Lixeira. Nada no GitHub é afetado: o Whoships só lê.</p>"]
+      [
+        "Primeiros passos",
+        "<ol class=\"steps\"><li>Abra o Whoships. Na janela de boas-vindas, clique em <strong>Entrar com o GitHub</strong>, copie o código, cole-o na página do GitHub que se abre e clique em <strong>Authorize</strong>. Ou teste tudo antes com <strong>Testar com dados de exemplo</strong>.</li><li>Escolha a organização que quer acompanhar.</li><li>Adicione widgets: clique na mesa com a tecla Control pressionada, escolha <strong>Editar Widgets</strong>, procure por <strong>Whoships</strong> e arraste um widget para a mesa.</li><li>Para o painel na mesa inteira, clique no ícone do Whoships na barra de menus e ative <strong>Painel na mesa</strong>.</li></ol>"
+      ],
+      [
+        "“Esperando a sua organização aprovar o Whoships”",
+        "<p>Muitas organizações só deixam apps aprovados lerem seus dados privados. Nesse caso, o Whoships não mostra nada em vez de mostrar resultados errados ou vazios. Na tela de espera, clique em <strong>Abrir o Whoships no GitHub</strong> para solicitar acesso e envie a um owner da organização a mensagem pronta de <strong>Copiar mensagem para um owner</strong>. Os owners aprovam em Organization settings › Third-party access › OAuth app policy. O Whoships verifica a cada dois minutos e começa sozinho. Um token de acesso pessoal não depende dessa aprovação, se você preferir.</p>"
+      ],
+      [
+        "Entrar com um token de acesso pessoal",
+        "<p>Na janela de boas-vindas, escolha <strong>Usar um token</strong>. Crie um token clássico com os escopos <code>repo</code>, <code>read:org</code> e <code>read:user</code>. Se a sua organização usa login único (SSO), clique em <strong>Configure SSO</strong> ao lado do token no GitHub e autorize a organização.</p>"
+      ],
+      [
+        "Widgets",
+        "<ul><li>Cada card de widget tem um botão redondo de troca no canto superior direito que mostra a próxima lista. Para fixar um widget em uma lista, clique nele com a tecla Control pressionada e escolha <strong>Editar “Whoships”</strong>.</li><li>Os widgets se atualizam quando o Whoships atualiza, então mantenha o app aberto: Ajustes › Geral › <strong>Abrir ao iniciar sessão</strong>.</li><li>O macOS escurece os widgets da mesa enquanto outro app está em primeiro plano; isso é controlado em Ajustes do Sistema › Mesa e Dock › <strong>Escurecer widgets na mesa</strong>.</li></ul>"
+      ],
+      [
+        "Com que frequência ele atualiza",
+        "<p>Seus próprios PRs a cada 3 minutos, a atividade da org a cada 15 minutos e entrega, segurança e saúde do CI a cada hora, bem dentro do limite por hora da API do GitHub. Clique no botão de atualizar para atualizar agora.</p>"
+      ],
+      [
+        "Alguns cards dizem “requer acesso de admin da org”",
+        "<p>Runners auto-hospedados e colaboradores externos exigem acesso de admin da organização, o faturamento exige acesso de owner ou de billing manager, e os alertas de segurança exigem que os recursos estejam ativados e que você tenha acesso a eles. O Whoships mostra todo o resto e indica o que não conseguiu ler.</p>"
+      ],
+      [
+        "Teste gratuito e compra",
+        "<p>Os dados de exemplo são sempre grátis: escolha <strong>Testar com dados de exemplo</strong> para ver uma organização fictícia, sem precisar de conta do GitHub. Com a sua própria organização, o Whoships oferece um <strong>teste gratuito de 14 dias</strong> logo depois que você a escolhe. Após o teste, a compra única <strong>Whoships Lifetime</strong> mantém tudo funcionando, sem assinatura. Até lá, a barra de menus e os widgets pedem que você compre e nada é lido do GitHub. Veja o <a href=\"{p}/buy/\">Preço</a>.</p>"
+      ],
+      [
+        "Chaves de licença (compradas em whoships.app)",
+        "<ul><li><strong>Desbloquear:</strong> abra o Whoships, clique em <strong>Desbloquear</strong>, cole a chave de licença do e-mail da compra e clique em <strong>Ativar</strong>.</li><li><strong>Outro Mac:</strong> digite a mesma chave em todos os Macs que você usa pessoalmente.</li><li><strong>Perdeu a sua chave?</strong> Envie um e-mail do endereço usado na compra e nós a reenviaremos.</li><li><strong>Reembolsos</strong> em até 14 dias: veja a <a href=\"/refunds/\">Política de reembolso</a>.</li></ul>"
+      ],
+      [
+        "Compras na App Store",
+        "<p>Comprou na Mac App Store? Em outro Mac, ou depois de reinstalar, abra Ajustes › Conta e clique em <strong>Restaurar compras</strong>. O teste e o Whoships Lifetime pertencem à sua Conta Apple, então o teste só pode ser feito uma vez. Para reembolsos, use <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>, já que a Apple cuida dos pagamentos da App Store.</p>"
+      ],
+      [
+        "Sair",
+        "<p>Ajustes › Conta › <strong>Sair</strong> apaga o seu login e todos os dados obtidos do seu Mac. Para revogar também o acesso do Whoships no GitHub, abra GitHub › Settings › Applications.</p>"
+      ],
+      [
+        "Remover o Whoships",
+        "<p>Saia primeiro se quiser apagar os dados do app, depois encerre o Whoships e mova-o para a Lixeira. Nada no GitHub é afetado: o Whoships só lê.</p>"
+      ]
     ],
     "faqLink": "Procurando perguntas gerais? Veja as <a href=\"{p}/faq/\">Perguntas frequentes</a>."
   },
@@ -208,24 +375,162 @@
     "description": "Respostas sobre o Whoships, o app para Mac da sua organização do GitHub: o que ele lê, privacidade, aprovação da organização, preço e requisitos.",
     "h1": "Perguntas e respostas",
     "items": [
-      ["O que é o Whoships?", "O Whoships é um app para Mac que mostra os pull requests, reviews, CI, alertas de segurança e métricas DORA de uma organização do GitHub em widgets na mesa, na barra de menus e em um painel que ocupa a mesa inteira. Ele responde o que precisa de você, o que você está esperando, quem está trabalhando em quê e o que está pegando fogo."],
-      ["Para quem é o Whoships?", "Staff engineers, tech leads, gerentes de engenharia e CTOs que querem saber o que importa na organização sem abrir vinte abas no navegador. Desenvolvedores individuais usam Precisa de mim e Estou esperando para manter os próprios pull requests andando."],
-      ["Meu código ou meus dados são enviados para os seus servidores?", "Não. Só o app se comunica com o GitHub. Seu login fica nas Chaves do seu Mac, e o que o Whoships lê fica no seu Mac. O app envia estatísticas de uso anônimas, como quais recursos são usados, sem nenhum dado do GitHub. Você pode desativá-las em Ajustes › Geral."],
-      ["O Whoships altera alguma coisa no GitHub?", "Não. O Whoships só lê. Ele nunca comenta, aprova, faz merge, executa de novo nem altera configurações."],
-      ["Preciso da aprovação da minha organização?", "Se a sua organização restringe apps OAuth, um owner aprova o Whoships uma vez. O Whoships ajuda você a solicitar e copia uma mensagem pronta para um owner. Um token de acesso pessoal funciona sem essa aprovação."],
-      ["Posso testar sem entrar?", "Sim. Testar com dados de exemplo preenche todos os monitores, widgets e o painel com uma organização fictícia, sem conta do GitHub. Os dados de exemplo são sempre grátis."],
-      ["Quanto custa o Whoships?", "Acompanhar a sua própria organização é grátis por 14 dias. Depois, o Whoships Lifetime é uma compra única de €19.99 / US$19.99, com as atualizações do Whoships 1 incluídas. Não há assinatura."],
-      ["Com que frequência ele atualiza?", "Seus próprios pull requests a cada 3 minutos, a atividade da organização a cada 15 minutos e entrega, segurança e saúde do CI a cada hora. Uma organização típica usa cerca de 400 dos 5.000 pontos por hora da API do GitHub."],
-      ["Ele mede as métricas DORA?", "Sim. O monitor Entrega mede frequência de deploy, lead time de mudanças, taxa de falha de mudanças e tempo de recuperação a partir de GitHub Deployments, releases ou merges em branches de produção."],
-      ["Posso acompanhar mais de uma organização?", "O Whoships acompanha uma organização por vez. Você pode trocar de organização nos Ajustes."],
-      ["Funciona com o GitHub Enterprise?", "O Whoships funciona com organizações no github.com, incluindo as do GitHub Enterprise Cloud. O GitHub Enterprise Server ainda não é compatível."],
-      ["Funciona no iPhone, no Windows ou no Linux?", "Não. O Whoships é um app para Mac e requer macOS 26 ou posterior."],
-      ["O Whoships é feito pelo GitHub?", "Não. O Whoships é feito por um desenvolvedor independente e não é afiliado à GitHub, Inc. Ele usa a API pública do GitHub com a sua própria conta."]
+      [
+        "O que é o Whoships?",
+        "O Whoships é um app para Mac que mostra os pull requests, reviews, CI, alertas de segurança e métricas DORA de uma organização do GitHub em widgets na mesa, na barra de menus e em um painel que ocupa a mesa inteira. Ele responde o que precisa de você, o que você está esperando, quem está trabalhando em quê e o que está pegando fogo."
+      ],
+      [
+        "Para quem é o Whoships?",
+        "Staff engineers, tech leads, gerentes de engenharia e CTOs que querem saber o que importa na organização sem abrir vinte abas no navegador. Desenvolvedores individuais usam Precisa de mim e Estou esperando para manter os próprios pull requests andando."
+      ],
+      [
+        "Meu código ou meus dados são enviados para os seus servidores?",
+        "Não. Só o app se comunica com o GitHub. Seu login fica nas Chaves do seu Mac, e o que o Whoships lê fica no seu Mac. O app envia estatísticas de uso anônimas, como quais recursos são usados, sem nenhum dado do GitHub. Você pode desativá-las em Ajustes › Geral."
+      ],
+      [
+        "O Whoships altera alguma coisa no GitHub?",
+        "Não. O Whoships só lê. Ele nunca comenta, aprova, faz merge, executa de novo nem altera configurações."
+      ],
+      [
+        "Preciso da aprovação da minha organização?",
+        "Se a sua organização restringe apps OAuth, um owner aprova o Whoships uma vez. O Whoships ajuda você a solicitar e copia uma mensagem pronta para um owner. Um token de acesso pessoal funciona sem essa aprovação."
+      ],
+      [
+        "Posso testar sem entrar?",
+        "Sim. Testar com dados de exemplo preenche todos os monitores, widgets e o painel com uma organização fictícia, sem conta do GitHub. Os dados de exemplo são sempre grátis."
+      ],
+      [
+        "Quanto custa o Whoships?",
+        "Acompanhar a sua própria organização é grátis por 14 dias. Depois, o Whoships Lifetime é uma compra única de €19.99 / US$19.99, com as atualizações do Whoships 1 incluídas. Não há assinatura."
+      ],
+      [
+        "Com que frequência ele atualiza?",
+        "Seus próprios pull requests a cada 3 minutos, a atividade da organização a cada 15 minutos e entrega, segurança e saúde do CI a cada hora. Uma organização típica usa cerca de 400 dos 5.000 pontos por hora da API do GitHub."
+      ],
+      [
+        "Ele mede as métricas DORA?",
+        "Sim. O monitor Entrega mede frequência de deploy, lead time de mudanças, taxa de falha de mudanças e tempo de recuperação a partir de GitHub Deployments, releases ou merges em branches de produção."
+      ],
+      [
+        "Posso acompanhar mais de uma organização?",
+        "O Whoships acompanha uma organização por vez. Você pode trocar de organização nos Ajustes."
+      ],
+      [
+        "Funciona com o GitHub Enterprise?",
+        "O Whoships funciona com organizações no github.com, incluindo as do GitHub Enterprise Cloud. O GitHub Enterprise Server ainda não é compatível."
+      ],
+      [
+        "Funciona no iPhone, no Windows ou no Linux?",
+        "Não. O Whoships é um app para Mac e requer macOS 26 ou posterior."
+      ],
+      [
+        "O Whoships é feito pelo GitHub?",
+        "Não. O Whoships é feito por um desenvolvedor independente e não é afiliado à GitHub, Inc. Ele usa a API pública do GitHub com a sua própria conta."
+      ]
     ]
   },
   "notFound": {
     "title": "Página não encontrada | Whoships",
     "h1": "Página não encontrada",
     "text": "Esta página não existe. Tente a <a href=\"{p}/\">página inicial</a> ou o <a href=\"{p}/support/\">Suporte</a>."
+  },
+  "questions": "Questions",
+  "minutes": "{n} min",
+  "sections": {
+    "watchers": {
+      "title": "Whoships Watchers: 10 Views of Your GitHub Org",
+      "description": "The ten Whoships watchers: what needs you, what you're waiting on, attention, team activity, flow health, DORA, security and CI health.",
+      "crumb": "Watchers",
+      "h1": "Ten watchers for your GitHub organization",
+      "answer": "A watcher is one question Whoships keeps answering about your GitHub organization, like “what needs my review?” or “which workflows are flaky?”. Each one refreshes on its own schedule and shows as a widget, a desktop dashboard card, and, for the first three, in the menu bar.",
+      "colWatcher": "Watcher",
+      "colAnswers": "Answers",
+      "colRefresh": "Refresh",
+      "whereTitle": "Where do watchers show?",
+      "whereText": "On the <a href=\"{p}/github-dashboard-mac/\">desktop dashboard</a> as cards, in <a href=\"{p}/github-widgets-mac/\">widgets</a> (one watcher per widget, two in extra large, or “Most urgent”), and in the <a href=\"{p}/github-menu-bar-app-mac/\">menu bar</a>, which shows Needs me, I'm waiting on and Attention.",
+      "apiTitle": "How much of GitHub's API do they use?",
+      "apiText": "About 400 of GitHub's 5,000 API points an hour for a typical organization. Requests for unchanged data cost nothing, and the hourly watchers pause if the remaining budget runs low."
+    },
+    "guides": {
+      "title": "Guides: GitHub Pull Requests, CI and DORA | Whoships",
+      "description": "Practical guides for keeping a GitHub organization's pull requests, reviews, CI and delivery metrics in view on your Mac.",
+      "crumb": "Guides",
+      "h1": "Guides",
+      "answer": "Practical guides for staying on top of a GitHub organization from your Mac: reviews waiting for you, failing CI, DORA metrics, security, organization approval and the apps that help."
+    },
+    "compare": {
+      "title": "Whoships Compared: GitHub Apps and Metrics Tools",
+      "description": "How Whoships compares with other ways to follow a GitHub organization: menu bar apps, GitHub's own notifications and engineering-metrics platforms.",
+      "crumb": "Comparisons",
+      "h1": "Comparisons",
+      "answer": "Honest comparisons between Whoships and other ways to keep up with a GitHub organization, including when the other option is the better choice. Competitor facts were checked on their own websites on the date shown on each page."
+    },
+    "for": {
+      "title": "Whoships Use Cases: Staff Engineers, Managers, CTOs",
+      "description": "How staff engineers, engineering managers, startup CTOs and open-source maintainers use Whoships to keep a GitHub organization in view on the Mac.",
+      "crumb": "Use cases",
+      "h1": "Use cases",
+      "answer": "Whoships shows the same GitHub organization differently depending on your job. These pages show which watchers each role relies on, a widget layout that works, and how to set it up."
+    },
+    "glossary": {
+      "title": "Glossary: DORA and Pull Request Metrics | Whoships",
+      "description": "Plain definitions of DORA metrics and pull request flow terms: deployment frequency, lead time, change failure rate, cycle time, flaky tests and more.",
+      "crumb": "Glossary",
+      "h1": "Glossary",
+      "answer": "Short, plain definitions of the delivery and code review terms Whoships measures, with how each is calculated from GitHub data and what a good value looks like."
+    }
+  },
+  "watcherPage": {
+    "imageAlt": "The {name} watcher as a large widget, with sample data from a made-up organization",
+    "caption": "{name} as a large widget, with sample data. Refreshes every {minutes} minutes.",
+    "showsTitle": "What does {name} show?",
+    "howTitle": "How does Whoships work it out?",
+    "accessTitle": "What access does it need?",
+    "readOnly": "Whoships only reads; it never changes anything on GitHub.",
+    "whereTitle": "Where can I see it?",
+    "whereText": "As a card on the <a href=\"{p}/github-dashboard-mac/\">desktop dashboard</a> and in a <a href=\"{p}/github-widgets-mac/\">widget</a> of any size. Try it with sample data before signing in.",
+    "whereTextMenubar": "As a card on the <a href=\"{p}/github-dashboard-mac/\">desktop dashboard</a>, in a <a href=\"{p}/github-widgets-mac/\">widget</a> of any size, and in the <a href=\"{p}/github-menu-bar-app-mac/\">menu bar</a> popover. Try it with sample data before signing in.",
+    "othersTitle": "Other watchers"
+  },
+  "press": {
+    "title": "Whoships Press Kit: Facts, Screenshots and Icon",
+    "description": "Press kit for Whoships, the Mac app that shows a GitHub organization's PRs, CI and DORA metrics on the desktop: fact sheet, descriptions, images.",
+    "crumb": "Press kit",
+    "h1": "Press kit",
+    "factsTitle": "Fact sheet",
+    "rows": {
+      "name": "Name",
+      "developer": "Developer",
+      "developerValue": "{author}, independent developer, Spain",
+      "platform": "Platform",
+      "platformValue": "Mac, macOS {macos} or later",
+      "version": "Current version",
+      "versionValue": "{version} (<a href=\"/changelog/\">release notes</a>)",
+      "what": "What it does",
+      "whatValue": "Keeps one GitHub organization's pulse in front of you: what needs your review, what you're waiting on, who is working on what, and what's on fire, plus flow health, DORA delivery metrics, security alerts and CI health.",
+      "where": "Where it shows",
+      "whereValue": "Desktop widgets from small to extra large, the menu bar, a dashboard that fills the desktop behind your windows, and notifications",
+      "how": "How",
+      "howValue": "Reads GitHub's API with the user's own sign-in, on the Mac. Read-only. No server, no account with us; the sign-in stays in the keychain.",
+      "watchers": "Watchers",
+      "languages": "App languages",
+      "price": "Price",
+      "priceValue": "Free download; sample data always free; {trial}-day free trial with your own organization; then Whoships Lifetime, €{eur} / US${usd} one-time. No subscription.",
+      "availability": "Availability",
+      "availabilityValue": "<a href=\"{store}\">Mac App Store</a> and direct download from whoships.app",
+      "contact": "Contact"
+    },
+    "shortTitle": "Short description (25 words)",
+    "short": "Whoships puts your GitHub organization on your Mac desktop: pull requests waiting for you, red CI with the reason, DORA metrics and security alerts, in widgets.",
+    "longTitle": "Long description",
+    "long": [
+      "Engineering leads keep twenty browser tabs open to know what is going on in their GitHub organization. Whoships replaces them with ten watchers that live on the Mac desktop. Needs me lists the reviews waiting for you and your pull requests with failed CI, with the reason worked out from the job log. Attention flags red CI on main, force pushes and unreviewed merges across the organization. Flow health, Delivery (DORA), Security and CI health give team leads and CTOs cycle time, the four DORA metrics, Dependabot and code scanning alerts, and flaky workflows.",
+      "Everything shows in widgets from small to extra large, a menu bar count, and a dashboard that sits on the wallpaper behind your windows. Whoships reads GitHub directly from the Mac, read-only, with no server in between. It can be tried with sample data and no account, is free for 14 days with your own organization, and then costs a one-time €19.99."
+    ],
+    "imagesTitle": "Screenshots and icon",
+    "imgDashboard": "The desktop dashboard with sample data",
+    "imgWidgets": "Widgets on the desktop with sample data",
+    "imgIcon": "App icon",
+    "imagesNote": "You may use these images to write about Whoships. Please don't alter the icon. All screenshots show a made-up organization."
   }
 }

@@ -1,0 +1,42 @@
+---js
+{
+  // The index page of each article section (guides, comparisons, use cases, glossary) in every locale.
+  pagination: { data: "sectionList", size: 1, alias: "locale", addAllPagesToCollections: true },
+  updated: "2026-12-08",
+  eleventyComputed: {
+    s: (d) => (d.i18n[d.locale.code] || d.i18n.en).sections[d.locale.section],
+    permalink: (d) => `${d.locale.prefix}/${d.locale.section}/`,
+    placement: (d) => `${d.locale.section}_index`,
+    title: (d) => (d.i18n[d.locale.code] || d.i18n.en).sections[d.locale.section].title,
+    description: (d) => (d.i18n[d.locale.code] || d.i18n.en).sections[d.locale.section].description,
+    crumbs: (d) => [{ name: (d.i18n[d.locale.code] || d.i18n.en).sections[d.locale.section].crumb }],
+  },
+}
+---
+{%- set p = locale.prefix -%}
+<article class="doc">
+  <h1>{{ s.h1 }}</h1>
+  <p class="answer">{{ s.answer }}</p>
+  <div class="cards-links">
+    {%- for g in collections[locale.section] | inLocale(locale.code) %}
+    <a href="{{ g.url }}"><strong>{{ g.data.h1 or g.data.title }}</strong><span>{{ g.data.description }}</span></a>
+    {%- endfor %}
+  </div>
+  {%- for other in ["guides", "compare", "for", "glossary"] %}{% if other != locale.section %}
+  <h2><a href="{{ p }}/{{ other }}/">{{ t.sections[other].h1 }}</a></h2>
+  <div class="cards-links">
+    {%- for g in collections[other] | inLocale(locale.code) %}
+    <a href="{{ g.url }}"><strong>{{ g.data.h1 or g.data.title }}</strong><span>{{ g.data.description }}</span></a>
+    {%- endfor %}
+  </div>
+  {%- endif %}{% endfor %}
+  {%- if locale.section == "guides" %}
+  <h2><a href="{{ p }}/watchers/">{{ t.sections.watchers.h1 }}</a></h2>
+  <ul class="pill-grid left">
+    {%- for w in watchers %}
+    <li><a href="{{ p }}/watchers/{{ w.slug }}/">{{ t.watcherNames[w.key] }}</a></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+</article>
+{% include "band.njk" %}
