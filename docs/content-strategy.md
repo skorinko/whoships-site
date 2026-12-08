@@ -164,7 +164,10 @@ them in (see launch-kit.md), not the publishing date.
 
 ## 5. Off-site
 
-See [launch-kit.md](launch-kit.md) for ready-to-paste copy.
+Launch week is **25–29 January 2027**: day-by-day plan in [launch-checklist.md](launch-checklist.md),
+copy in [launch-kit.md](launch-kit.md), contacts in [press-contacts.md](press-contacts.md), answers in
+[saved-replies.md](saved-replies.md), App Store nomination in
+[featuring-nomination.md](featuring-nomination.md).
 
 - **Payments work:** live Paddle checkout checked on 2026-11-29.
 - **Listings (P1):** AlternativeTo (as an alternative to Trailer, Gitify, LinearB), Product Hunt,
