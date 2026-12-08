@@ -156,7 +156,7 @@ them in (see launch-kit.md), not the publishing date.
       `/`, `/github-widgets-mac/`, `/watchers/dora-metrics/` and `/de/`.
 - [x] Bing Webmaster Tools (2026-11-20): import from Search Console, submit the sitemap (Bing feeds ChatGPT
       search and Copilot).
-- [ ] IndexNow: after each deploy, ping (home page pinged 2026-11-20, accepted with 202)
+- [ ] IndexNow: after each deploy, ping (home page 2026-11-20; all 631 sitemap URLs POSTed 2026-12-08, accepted with 200)
       `https://api.indexnow.org/indexnow?url=<changed url>&key=<key in static/>`.
 - [x] App Store version live (1.0.18); the site deliberately keeps `appStoreLive: false` and
       sends people to the dmg (2026-12-04). Badges and `pt=` only if that changes.
