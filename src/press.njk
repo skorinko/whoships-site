@@ -51,4 +51,9 @@
     <li><a href="/assets/icon.png">{{ s.imgIcon }}</a> (PNG, 512×512)</li>
   </ul>
   <p class="small">{{ s.imagesNote }}</p>
+  {%- if locale.code == "en" %}
+
+  <h2>Listed on</h2>
+  {% include "badges.njk" %}
+  {%- endif %}
 </article>

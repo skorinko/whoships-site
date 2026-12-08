@@ -119,3 +119,9 @@ footer .wrap { flex-direction: column; }
 .price { padding-top: 40px; }
 .price .note a { color: var(--accent); }
 .doc .button.secondary, .band .button.secondary { background: var(--bg); }
+
+/* Directory badges (Dock Gallery): small, centred, below the FAQ on the home page. */
+.badges { text-align: center; margin: 24px 0; }
+.badges img { width: auto; display: inline-block; vertical-align: middle; margin: 4px 8px; }
+.doc .badges { text-align: left; }
+.doc .badges a:first-child img { margin-left: 0; }

@@ -219,9 +219,9 @@ engineering-management, developer-tools, menu-bar, widgets, macos
 
 ### 4. Dock Gallery
 - **Where:** https://dock.gallery/submit (sign in with GitHub or email). Guidelines: /guidelines
-- **Needs first:** the "Curated on Dock.Gallery" badge on a public page of whoships.app, followed
-  link, kept up (checked daily). Mailkin shows it on the home and press pages; ask Claude to add it
-  to Whoships the same way.
+- **Badge:** in place since 8 Dec on the English home page and the press page
+  (`src/_includes/badges.njk`), a followed link they re-check daily: keep it up. Badge page:
+  `https://whoships.app/`.
 - **Fields:** website `https://whoships.app/?utm_source=dockgallery&utm_campaign=directory`; badge
   page; name `Whoships`; tagline (≤90) the 85-character one; category Developer Tools; pricing
   Free trial (or One-time); minimum macOS 26; Universal; distribution Direct download; download URL
