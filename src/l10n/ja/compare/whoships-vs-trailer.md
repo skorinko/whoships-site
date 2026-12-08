@@ -1,5 +1,5 @@
 ---
-title: "Whoships と Trailer の比較：Mac で GitHub の PR"
+title: "Whoships と Trailer の比較：Mac で GitHub PR"
 h1: Whoships と Trailer の比較
 short: Whoships と Trailer
 description: "Trailer は自分の PR と Issue を表示する無料のメニューバーアプリ。Whoships は Organization 全体を CI の失敗理由や DORA とともに表示。"

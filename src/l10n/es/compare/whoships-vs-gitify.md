@@ -4,6 +4,7 @@ h1: Whoships vs Gitify
 short: Whoships vs Gitify
 description: "Gitify: notificaciones de GitHub gratis en la barra de menús de Mac, Windows y Linux. Whoships: PRs, CI y métricas de tu organización en widgets."
 layout: article.njk
+order: 2
 updated: 2026-11-20
 faqItems:
   - ["¿Qué hace Gitify?", "Gitify muestra tus notificaciones de GitHub, y de GitLab, Gitea, Forgejo, Codeberg y Bitbucket, en la barra de menús o en la bandeja del sistema, con notificaciones nativas. Es gratuito y de código abierto."]

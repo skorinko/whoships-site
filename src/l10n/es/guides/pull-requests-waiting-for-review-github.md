@@ -4,6 +4,7 @@ h1: Ve todos los pull requests que esperan tu revisión en una organización
 short: PRs que esperan tu revisión
 description: "Cuatro formas de ver todos los pull requests de GitHub que esperan tu revisión en una organización, incluidas las de tu equipo, de filtros a un widget."
 layout: article.njk
+order: 1
 updated: 2026-11-20
 faqItems:
   - ["¿Cómo encuentro en GitHub los pull requests en los que se pide mi revisión?", "Busca <code>is:pr is:open review-requested:@me</code>, o abre github.com/pulls/review-requested. Añade <code>org:your-org</code> para limitarlo a una organización."]

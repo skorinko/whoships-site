@@ -192,12 +192,12 @@
   },
   "flowHealth": {
     "name": "Santé du flux",
-    "title": "Cycle time des PR et goulots de revue | Whoships",
-    "description": "Whoships suit le cycle time des PR, le délai avant première revue, les PR qui stagnent ou trop grosses et les goulots de revue de votre org GitHub.",
-    "h1": "Le cycle time des pull requests et les goulots de revue",
-    "answer": "Le moniteur Santé du flux montre avec quelle fluidité les pull requests passent en revue dans votre organisation GitHub : le délai médian avant la première revue et le cycle time, plus les pull requests bloquées. Il signale les PR qui stagnent, les PR sans revue après un jour, les PR trop volumineuses, les brouillons qui vieillissent, les relecteurs qui croulent sous les demandes et les branches abandonnées.",
+    "title": "Temps de cycle des PR et goulots de revue | Whoships",
+    "description": "Whoships suit le temps de cycle des PR, le délai avant première revue, les PR qui stagnent ou trop grosses et les goulots de revue de votre org GitHub.",
+    "h1": "Le temps de cycle des pull requests et les goulots de revue",
+    "answer": "Le moniteur Santé du flux montre avec quelle fluidité les pull requests passent en revue dans votre organisation GitHub : le délai médian avant la première revue et le temps de cycle, plus les pull requests bloquées. Il signale les PR qui stagnent, les PR sans revue après un jour, les PR trop volumineuses, les brouillons qui vieillissent, les relecteurs qui croulent sous les demandes et les branches abandonnées.",
     "shows": [
-      "Le délai médian avant la première revue et le cycle time médian (de l’ouverture au merge)",
+      "Le délai médian avant la première revue et le temps de cycle médian (de l’ouverture au merge)",
       "Les pull requests qui stagnent : aucune mise à jour depuis 3 jours",
       "Les pull requests sans revue un jour après leur ouverture",
       "Les pull requests trop volumineuses : plus de 1 000 lignes modifiées",
@@ -205,7 +205,7 @@
       "Les goulots de revue : les personnes avec 3 demandes de revue en attente ou plus"
     ],
     "how": [
-      "Whoships lit les pull requests ouvertes et récemment fusionnées avec leurs revues. Le délai avant première revue va de l’ouverture à la première revue par une autre personne que l’auteur ; le cycle time va de l’ouverture au merge. Ce sont des médianes, donc une vieille pull request isolée ne les fausse pas.",
+      "Whoships lit les pull requests ouvertes et récemment fusionnées avec leurs revues. Le délai avant première revue va de l’ouverture à la première revue par une autre personne que l’auteur ; le temps de cycle va de l’ouverture au merge. Ce sont des médianes, donc une vieille pull request isolée ne les fausse pas.",
       "Les seuils (3 jours pour les PR qui stagnent, 7 pour les brouillons qui vieillissent, 30 pour les branches abandonnées, 1 000 lignes pour les PR trop volumineuses) se modifient dans Réglages › Règles."
     ],
     "access": "Votre connexion GitHub avec les scopes <code>repo</code> et <code>read:org</code>.",
@@ -215,7 +215,7 @@
         "Beaucoup d’équipes visent le jour ouvré même. Le plus important est la tendance : si la médiane ne cesse de monter, les revues deviennent le goulot d’étranglement."
       ],
       [
-        "Comment le cycle time est-il mesuré ?",
+        "Comment le temps de cycle est-il mesuré ?",
         "De l’ouverture d’une pull request à son merge, en médiane sur les pull requests récemment fusionnées dans les dépôts suivis."
       ],
       [

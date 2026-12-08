@@ -4,6 +4,7 @@ h1: Por que a minha execução do GitHub Actions falhou?
 short: Por que o GitHub Actions falhou
 description: "Descubra rápido por que uma execução do GitHub Actions falhou: leia o step que falhou e o fim do log, e reconheça timeout, disco cheio e testes instáveis."
 layout: article.njk
+order: 4
 updated: 2026-11-20
 faqItems:
   - ["Onde fica o erro em um log do GitHub Actions?", "Abra a execução que falhou, clique no job que falhou e expanda o step com o X vermelho. O erro quase sempre está nas últimas 20 a 50 linhas desse step."]

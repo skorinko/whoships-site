@@ -4,6 +4,7 @@ h1: Whoships vs o painel e as notificações do próprio GitHub
 short: Whoships vs as ferramentas do GitHub
 description: "O que o painel Pull requests, as notificações e o GitHub Desktop já fazem de graça, e o que o Whoships acrescenta no Mac para uma organização inteira."
 layout: article.njk
+order: 3
 updated: 2026-11-20
 faqItems:
   - ["O GitHub tem um painel para os meus pull requests?", "Sim. O painel Pull requests em github.com/pulls, disponível para todos desde julho de 2026, mostra as solicitações de review, os seus PRs que precisam de correção e os prontos para o merge."]

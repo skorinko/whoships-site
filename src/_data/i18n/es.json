@@ -460,21 +460,21 @@
     },
     "compare": {
       "title": "Whoships comparado: apps de GitHub y de métricas",
-      "description": "Cómo se compara Whoships con otras formas de seguir una organización de GitHub: apps de barra de menús, las notificaciones de GitHub y plataformas de métricas.",
+      "description": "Cómo se compara Whoships con otras formas de seguir una organización de GitHub: apps de barra de menús, notificaciones de GitHub y plataformas de métricas.",
       "crumb": "Comparativas",
       "h1": "Comparativas",
       "answer": "Comparativas honestas entre Whoships y otras formas de estar al día de una organización de GitHub, incluido cuándo la otra opción es mejor. Los datos de la competencia se comprobaron en sus propias webs en la fecha que indica cada página."
     },
     "for": {
       "title": "Casos de uso de Whoships: staff engineers, managers, CTO",
-      "description": "Cómo usan Whoships los staff engineers, engineering managers, CTO de startups y mantenedores de código abierto para seguir una organización de GitHub en el Mac.",
+      "description": "Cómo usan Whoships los staff engineers, engineering managers, CTO de startups y mantenedores open source para seguir su organización de GitHub en el Mac.",
       "crumb": "Casos de uso",
       "h1": "Casos de uso",
       "answer": "Whoships muestra la misma organización de GitHub de forma distinta según tu trabajo. Estas páginas muestran en qué monitores se apoya cada rol, una distribución de widgets que funciona y cómo configurarla."
     },
     "glossary": {
       "title": "Glosario: métricas DORA y de pull requests | Whoships",
-      "description": "Definiciones claras de las métricas DORA y del flujo de pull requests: frecuencia de despliegue, lead time, tasa de fallos, cycle time, tests inestables y más.",
+      "description": "Definiciones claras de las métricas DORA y del flujo de pull requests: frecuencia de despliegue, lead time, tasa de fallos, cycle time y tests inestables.",
       "crumb": "Glosario",
       "h1": "Glosario",
       "answer": "Definiciones breves y claras de los términos de entrega y revisión de código que mide Whoships, con cómo se calcula cada uno a partir de los datos de GitHub y qué se considera un buen valor."

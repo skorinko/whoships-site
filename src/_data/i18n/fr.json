@@ -474,7 +474,7 @@
     },
     "glossary": {
       "title": "Glossaire : métriques DORA et de pull requests | Whoships",
-      "description": "Définitions simples des métriques DORA et du flux des pull requests : fréquence de déploiement, délai, taux d’échec, cycle time, tests instables.",
+      "description": "Définitions simples des métriques DORA et du flux des pull requests : fréquence de déploiement, délai, taux d’échec, temps de cycle, tests instables.",
       "crumb": "Glossaire",
       "h1": "Glossaire",
       "answer": "Des définitions courtes et simples des termes de livraison et de revue de code que mesure Whoships, avec la façon dont chacun est calculé à partir des données GitHub et ce qu’est une bonne valeur."
@@ -524,7 +524,7 @@
     "short": "Whoships met votre organisation GitHub sur le bureau du Mac : les pull requests qui vous attendent, la CI au rouge avec la raison, les métriques DORA et les alertes de sécurité, dans des widgets.",
     "longTitle": "Description longue",
     "long": [
-      "Les leads techniques gardent vingt onglets ouverts pour savoir ce qui se passe dans leur organisation GitHub. Whoships les remplace par dix moniteurs qui vivent sur le bureau du Mac. Pour moi liste les revues qui vous attendent et vos pull requests dont la CI a échoué, avec la raison déduite du log du job. Attention signale la CI au rouge sur main, les force push et les merges sans revue dans toute l’organisation. Santé du flux, Livraison (DORA), Sécurité et Santé de la CI donnent aux leads d’équipe et aux CTO le cycle time, les quatre métriques DORA, les alertes Dependabot et code scanning, et les workflows instables.",
+      "Les leads techniques gardent vingt onglets ouverts pour savoir ce qui se passe dans leur organisation GitHub. Whoships les remplace par dix moniteurs qui vivent sur le bureau du Mac. Pour moi liste les revues qui vous attendent et vos pull requests dont la CI a échoué, avec la raison déduite du log du job. Attention signale la CI au rouge sur main, les force push et les merges sans revue dans toute l’organisation. Santé du flux, Livraison (DORA), Sécurité et Santé de la CI donnent aux leads d’équipe et aux CTO le temps de cycle, les quatre métriques DORA, les alertes Dependabot et code scanning, et les workflows instables.",
       "Tout s’affiche dans des widgets de petit à très grand, un compteur dans la barre des menus et un tableau de bord posé sur le fond d’écran, derrière vos fenêtres. Whoships lit GitHub directement depuis le Mac, en lecture seule, sans serveur intermédiaire. On peut l’essayer avec des données d’exemple et sans compte ; il est gratuit pendant 14 jours avec votre propre organisation, puis coûte €19.99 une seule fois."
     ],
     "imagesTitle": "Captures d’écran et icône",

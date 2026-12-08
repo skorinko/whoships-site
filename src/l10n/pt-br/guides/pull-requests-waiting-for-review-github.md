@@ -4,6 +4,7 @@ h1: Veja todos os pull requests esperando o seu review em uma organização
 short: PRs esperando o seu review
 description: "Quatro formas de achar todos os PRs do GitHub esperando o seu review em uma organização, incluindo os do time, de filtros de busca a um widget no Mac."
 layout: article.njk
+order: 1
 updated: 2026-11-20
 faqItems:
   - ["Como encontro os pull requests em que o meu review foi solicitado no GitHub?", "Busque por <code>is:pr is:open review-requested:@me</code> ou abra github.com/pulls/review-requested. Adicione <code>org:your-org</code> para limitar a uma organização."]

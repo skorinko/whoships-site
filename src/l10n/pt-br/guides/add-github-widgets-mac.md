@@ -4,6 +4,7 @@ h1: Adicione widgets do GitHub na mesa do seu Mac
 short: Widgets do GitHub no Mac
 description: "Passo a passo: coloque pull requests, reviews e CI do GitHub na mesa do Mac com widgets, escolha o que cada um mostra e veja três arranjos por função."
 layout: article.njk
+order: 2
 updated: 2026-11-20
 faqItems:
   - ["O GitHub tem widget para Mac?", "Não. O app oficial do GitHub para Mac, o GitHub Desktop, é um cliente Git sem widgets. O Whoships adiciona widgets no Mac para uma organização do GitHub."]

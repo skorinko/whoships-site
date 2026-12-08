@@ -9,10 +9,9 @@ and this file together.
 
 - [x] **People can pay.** `assets/buy.js` has the live Paddle token and price; Paddle has approved
       whoships.app, the default payment link is `https://whoships.app/buy/` (Checkout settings,
-      required for any live checkout), and a live checkout opens there (checked 2026-11-29). The App
-      Store version is still "coming soon". A launch sends one burst of visitors: if they can't buy
+      required for any live checkout), and a live checkout opens there (checked 2026-11-29). A launch sends one burst of visitors: if they can't buy
       after the trial, it's wasted. Still worth one real purchase and refund before launch.
-- [ ] The `seo-foundation` site is deployed, Search Console and Bing are set up, sitemap submitted.
+- [x] The site is deployed, Search Console and Bing are set up, sitemap submitted (2026-11-20).
 - [ ] 60-second demo video uploaded (script below), so every listing can link it.
 - [ ] Images ready: `assets/dashboard.png`, `assets/widgets.png` (2880×1800, sample data), plus the
       App Store screenshots in `Whoships/app-store/screenshots/`.
@@ -22,6 +21,17 @@ and this file together.
 **Always:** say you're the developer, answer quickly and plainly, never ask friends to upvote
 (Product Hunt, HN and Reddit penalize it), and link with a `utm_source` so PostHog shows where
 people came from, e.g. `https://whoships.app/?utm_source=producthunt`.
+
+## Promotion order for the content (months 1–3)
+
+All pages are live in 11 languages; promote them one theme a month so each push has something new.
+Link with `utm_source`, and the page in the reader's language where it exists (`/de/…`, `/ja/…`).
+
+| Month | Pages | Where |
+|---|---|---|
+| 1 | `/for/staff-engineers/`, `/for/engineering-managers/`, `/for/startup-ctos/`, `/for/open-source-maintainers/`; guides on standups, review bottlenecks, Dependabot; vs Raycast | r/EngineeringManagers, r/ExperiencedDevs, LinkedIn, Indie Hackers; answer threads on review bottlenecks and standups |
+| 2 | Guides on stale PRs, flaky tests, GitHub Deployments; menu bar PR apps compared; DORA glossary | Dev newsletters (Console.dev, TLDR, Changelog News, Pointer), r/devops, r/github, Show HN with the DORA angle |
+| 3 | Weekly engineering report, branch protection audit, slow Actions; LinearB alternatives; PR flow glossary | AlternativeTo (alternative to LinearB, Swarmia, Trailer, Gitify), Product Hunt, Mac press; local Mac press in de, fr, ja once a native has read those locales |
 
 ## Core facts (copy from here)
 

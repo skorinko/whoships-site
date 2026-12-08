@@ -4,6 +4,7 @@ h1: Faça a sua organização do GitHub aprovar um app OAuth
 short: Aprovação de apps OAuth na org
 description: "Por que um app OAuth não vê os repositórios privados da sua organização do GitHub, como pedir aprovação, como um owner aprova e o que o app pode ler."
 layout: article.njk
+order: 5
 updated: 2026-11-20
 faqItems:
   - ["Por que um app OAuth não vê os repositórios privados da minha organização?", "A organização ativou as restrições de acesso de apps OAuth. Até um owner aprovar o app, ele só vê dados públicos, e o GitHub não informa nenhum erro."]

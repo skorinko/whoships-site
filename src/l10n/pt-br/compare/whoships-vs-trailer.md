@@ -4,6 +4,7 @@ h1: Whoships vs Trailer
 short: Whoships vs Trailer
 description: "O Trailer é um app gratuito e open source de barra de menus para seus PRs e issues. O Whoships acompanha a org inteira com widgets, motivos do CI e DORA."
 layout: article.njk
+order: 1
 updated: 2026-11-20
 faqItems:
   - ["O Trailer é gratuito?", "Sim. O Trailer é gratuito e open source, sob a licença MIT. O app para macOS é baixado do site dele e se atualiza sozinho."]

@@ -4,6 +4,7 @@ h1: Os melhores apps do GitHub para Mac
 short: Melhores apps do GitHub para Mac
 description: "Apps do GitHub para Mac comparados: GitHub Desktop, Trailer, Gitify, a extensão do GitHub para Raycast, apps de PRs na barra de menus e o Whoships."
 layout: article.njk
+order: 6
 updated: 2026-11-20
 faqItems:
   - ["Existe um app oficial do GitHub para Mac?", "O GitHub Desktop é o app oficial do GitHub para Mac. É um cliente Git para clonar, fazer commit e push, não um painel de pull requests, e não tem widgets."]

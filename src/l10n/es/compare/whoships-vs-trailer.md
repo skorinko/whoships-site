@@ -4,6 +4,7 @@ h1: Whoships vs Trailer
 short: Whoships vs Trailer
 description: "Trailer es una app gratuita y libre para tus PRs e issues de GitHub en la barra de menús. Whoships sigue toda una organización con widgets y DORA."
 layout: article.njk
+order: 1
 updated: 2026-11-20
 faqItems:
   - ["¿Trailer es gratis?", "Sí. Trailer es gratuito y de código abierto con licencia MIT. Su app para macOS se descarga desde su web y se actualiza sola."]

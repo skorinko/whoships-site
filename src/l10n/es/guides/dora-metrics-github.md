@@ -4,6 +4,7 @@ h1: Mide las métricas DORA desde GitHub sin una plataforma de métricas
 short: Métricas DORA desde GitHub
 description: "Cómo medir la frecuencia de despliegue, el lead time, la tasa de fallos y el tiempo de recuperación solo con datos de GitHub, y los límites del cálculo."
 layout: article.njk
+order: 3
 updated: 2026-11-20
 faqItems:
   - ["¿GitHub muestra por sí mismo las métricas DORA?", "No como un informe listo de las cuatro métricas DORA. Los datos están ahí (Deployments, releases, pull requests y merges), así que herramientas y scripts pueden calcularlas."]

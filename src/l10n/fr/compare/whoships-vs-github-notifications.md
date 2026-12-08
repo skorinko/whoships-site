@@ -32,7 +32,7 @@ faqItems:
 | Vit sur le bureau du Mac | Non | Widgets, barre des menus, tableau de bord plein bureau |
 | CI au rouge sur main, force push, merges sans revue dans toute l’org | Pas de vue unique | [Attention](/fr/watchers/red-ci-force-pushes/) |
 | Qui travaille sur quoi | Non | [Qui fait quoi](/fr/watchers/who-is-working-on-what/) |
-| PR qui stagnent, goulots de revue, cycle time | Non | [Santé du flux](/fr/watchers/pull-request-cycle-time/) |
+| PR qui stagnent, goulots de revue, temps de cycle | Non | [Santé du flux](/fr/watchers/pull-request-cycle-time/) |
 | Métriques DORA | Non | [Livraison (DORA)](/fr/watchers/dora-metrics/) |
 | Alertes de sécurité dans toute l’org | Par dépôt, ou dans la security overview | [Sécurité](/fr/watchers/security-alerts/) dans une seule carte |
 | Workflows instables et ralentis | Non | [Santé de la CI](/fr/watchers/github-actions-failures/) |

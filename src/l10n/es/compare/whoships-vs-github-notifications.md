@@ -4,6 +4,7 @@ h1: Whoships vs el panel y las notificaciones de GitHub
 short: Whoships vs las herramientas de GitHub
 description: "Lo que el panel de Pull requests, las notificaciones y GitHub Desktop ya hacen gratis, y lo que Whoships añade en el Mac para toda una organización."
 layout: article.njk
+order: 3
 updated: 2026-11-20
 faqItems:
   - ["¿GitHub tiene un panel para mis pull requests?", "Sí. El panel de Pull requests en github.com/pulls, disponible para todos desde julio de 2026, muestra las solicitudes de revisión, tus PRs que necesitan un arreglo y los que están listos para fusionar."]

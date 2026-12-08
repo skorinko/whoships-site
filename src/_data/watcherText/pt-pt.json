@@ -4,7 +4,7 @@
     "title": "PRs à espera da sua revisão, no Mac | Whoships",
     "description": "O Whoships lista os pull requests do GitHub à espera da sua revisão, mais os seus PRs com CI falhada, conflitos ou prontos para merge, num widget no Mac.",
     "h1": "Todos os pull requests à sua espera, num só widget",
-    "answer": "O monitor Precisa de mim reúne tudo na sua organização do GitHub que só você pode desbloquear: revisões pedidas a si ou às suas equipas, os seus pull requests com CI falhada e o motivo, conflitos de merge, alterações pedidas e PRs aprovados e prontos para merge. Atualiza-se a cada 3 minutos e aparece na secretária do seu Mac, na barra de menus e no painel na secretária.",
+    "answer": "O monitor Precisa de mim reúne tudo na sua organização do GitHub que só pode ser desbloqueado por si: revisões pedidas a si ou às suas equipas, os seus pull requests com CI falhada e o motivo, conflitos de merge, alterações pedidas e PRs aprovados e prontos para merge. Atualiza-se a cada 3 minutos e aparece na secretária do seu Mac, na barra de menus e no painel na secretária.",
     "shows": [
       "Pull requests em que foi pedida a sua revisão, ou a revisão de uma das suas equipas",
       "Os seus pull requests cuja CI falhou, com o motivo: testes, lint, build, timeout, disco cheio, memória esgotada, acesso negado e mais",
@@ -13,7 +13,7 @@
       "Pull requests atribuídos a si"
     ],
     "how": [
-      "O Whoships pede ao GitHub os pull requests abertos da organização que acompanha em que você, ou uma equipa de que faz parte, é revisor pedido, e os seus próprios pull requests abertos com o estado das revisões e das verificações.",
+      "O Whoships pede ao GitHub os pull requests abertos da organização que acompanha em que foi pedida a sua revisão, ou a de uma equipa de que faz parte, e os seus próprios pull requests abertos com o estado das revisões e das verificações.",
       "Quando uma verificação falha, o Whoships deduz o motivo a partir da conclusão da verificação, do nome do passo falhado e do fim do registo do job, para que a linha diga “Testes falharam” ou “Disco cheio” em vez de mostrar uma cruz vermelha. Cada registo é lido uma única vez e o resultado fica guardado no seu Mac."
     ],
     "access": "A sua sessão do GitHub com os âmbitos <code>repo</code>, <code>read:org</code> e <code>read:user</code>. Se a organização restringir apps OAuth, um proprietário aprova o Whoships uma vez.",

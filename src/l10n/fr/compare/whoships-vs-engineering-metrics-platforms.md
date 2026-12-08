@@ -21,7 +21,7 @@ faqItems:
 | | LinearB | Swarmia | Whoships |
 |---|---|---|---|
 | Type | Plateforme cloud | Plateforme cloud | App Mac, sans serveur |
-| Métriques DORA | Fréquence de déploiement, cycle time, taux d’échec des changements, MTTR | Fréquence de déploiement, change lead time, time to deploy, taux d’échec des changements, MTTR | Fréquence de déploiement, délai de livraison, taux d’échec des changements, temps de rétablissement |
+| Métriques DORA | Fréquence de déploiement, temps de cycle, taux d’échec des changements, MTTR | Fréquence de déploiement, change lead time, time to deploy, taux d’échec des changements, MTTR | Fréquence de déploiement, délai de livraison, taux d’échec des changements, temps de rétablissement |
 | Prix | $29 par utilisateur et par mois, annuel, 50 utilisateurs minimum ; Enterprise $59 | Gratuit jusqu’à 9 développeurs ; Standard $45, Enterprise $55 par développeur et par mois, annuel | €19.99 une fois par personne, après 14 jours gratuits |
 | Installation | GitHub App installée par un propriétaire ou un administrateur de l’org | GitHub App installée avec des droits d’administrateur | Connexion en votre nom ; un propriétaire devra peut-être approuver l’app OAuth |
 | Où vont vos données | Leur cloud | Leur cloud | Elles restent sur votre Mac |
