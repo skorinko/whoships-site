@@ -14,7 +14,6 @@
   },
 }
 ---
-{%- set enOnly = ' hreflang="en"' if locale.code != 'en' else '' -%}
 <article class="doc">
   <h1>{{ h.h1 }}</h1>
   <p class="answer">{{ h.answer }}</p>
@@ -30,7 +29,7 @@
   <h2>{{ t.home.watchersTitle }}</h2>
   <ul class="pill-grid left">
     {%- for w in watchers %}
-    <li><a href="/watchers/{{ w.slug }}/"{{ enOnly | safe }}>{{ t.watcherNames[w.key] }}</a></li>
+    <li><a href="{{ locale.prefix }}/watchers/{{ w.slug }}/">{{ t.watcherNames[w.key] }}</a></li>
     {%- endfor %}
   </ul>
   <h2>{{ t.home.faqTitle }}</h2>

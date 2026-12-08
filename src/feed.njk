@@ -20,7 +20,7 @@ eleventyExcludeFromCollections: true
       <description>{{ r.notes | xmlEscape }}</description>
     </item>
     {%- endfor %}
-    {%- for g in collections.guide %}{% if g.data.short %}
+    {%- for g in (collections.guides | inLocale("en")).concat(collections.glossary | inLocale("en")) %}{% if g.data.short %}
     <item>
       <title>{{ (g.data.h1 or g.data.title) | xmlEscape }}</title>
       <link>{{ g.url | absolute }}</link>

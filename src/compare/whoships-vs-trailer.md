@@ -2,8 +2,9 @@
 title: "Whoships vs Trailer: GitHub Pull Requests on Mac"
 h1: Whoships vs Trailer
 short: Whoships vs Trailer
-description: "Trailer is a free, open-source menu bar app for your GitHub PRs and issues. Whoships watches a whole organization with widgets, CI reasons and DORA metrics."
+description: "Trailer is a free, open-source menu bar app for your GitHub PRs and issues. Whoships watches a whole org with widgets, CI reasons and DORA."
 layout: article.njk
+order: 1
 updated: 2026-11-20
 faqItems:
   - ["Is Trailer free?", "Yes. Trailer is free and open source under the MIT license. Its macOS app is downloaded from its website and updates itself."]

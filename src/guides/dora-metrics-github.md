@@ -4,6 +4,7 @@ h1: Measure DORA metrics from GitHub without a metrics platform
 short: DORA metrics from GitHub
 description: "How to measure deployment frequency, lead time, change failure rate and time to restore from GitHub data alone, and where the estimates fall short."
 layout: article.njk
+order: 3
 updated: 2026-11-20
 faqItems:
   - ["Does GitHub show DORA metrics by itself?", "Not as a ready-made report for the four DORA metrics. The data is there (Deployments, releases, pull requests and merges), so tools and scripts can compute them."]

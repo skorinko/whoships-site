@@ -20,6 +20,7 @@ function walk(dir) {
 }
 const files = walk(out);
 const pages = files.filter((f) => f.endsWith(".html"));
+const noindexPage = (html) => /<meta name="robots" content="noindex">/.test(html);
 const urlOf = (f) => "/" + relative(out, f).replace(/index\.html$/, "").replace(/\\/g, "/");
 
 // 1. URLs that existed before the Eleventy site, and files other systems depend on.
@@ -45,6 +46,10 @@ for (const f of pages) {
   const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1];
   if (!title) err(`${url}: no <title>`);
   if (!desc) err(`${url}: no meta description`);
+  // Search results cut longer ones. Counted in characters after decoding entities.
+  const chars = (s) => [...(s || "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">")].length;
+  if (!noindexPage(html) && chars(title) > 60) err(`${url}: title is ${chars(title)} characters (max 60): ${title}`);
+  if (!noindexPage(html) && chars(desc) > 155) err(`${url}: description is ${chars(desc)} characters (max 155)`);
   const lang = (html.match(/<html lang="([^"]+)"/) || [])[1];
   if (!noindex) {
     // Unique within a locale; pt-BR and pt-PT (or en and de) may share a title as hreflang alternates.
@@ -89,7 +94,17 @@ for (const f of pages) {
   if (!inSitemap.has(SITE + urlOf(f))) err(`not in sitemap: ${urlOf(f)}`);
 }
 
-// 5. Locale strings in step with English.
+// 5. Every locale has the same pages as English (legal pages and the changelog are English-only).
+const ENGLISH_ONLY = ["/changelog/", "/privacy/", "/terms/", "/refunds/"];
+const indexable = pages.filter((f) => !noindexPage(readFileSync(f, "utf8"))).map(urlOf);
+const enPages = indexable.filter((u) => !/^\/(de|es|fr|it|ja|ko|pt-br|pt-pt|zh-hans|zh-hant)\//.test(u) && !ENGLISH_ONLY.includes(u));
+for (const code of ["de", "es", "fr", "it", "ja", "ko", "pt-br", "pt-pt", "zh-hans", "zh-hant"]) {
+  const have = new Set(indexable.filter((u) => u.startsWith(`/${code}/`)).map((u) => u.slice(code.length + 1)));
+  const missing = enPages.filter((u) => !have.has(u));
+  if (missing.length) err(`${code}: ${missing.length} page(s) missing, e.g. /${code}${missing[0]}`);
+}
+
+// 6. Locale strings in step with English.
 try { execFileSync("node", [join(root, "scripts/i18n-check.mjs")], { stdio: "pipe" }); }
 catch (e) { err("i18n-check failed:\n" + e.stdout); }
 

@@ -1,0 +1,324 @@
+{
+  "myActions": {
+    "name": "Precisa de mim",
+    "title": "PRs à espera da sua revisão, no Mac | Whoships",
+    "description": "O Whoships lista os pull requests do GitHub à espera da sua revisão, mais os seus PRs com CI falhada, conflitos ou prontos para merge, num widget no Mac.",
+    "h1": "Todos os pull requests à sua espera, num só widget",
+    "answer": "O monitor Precisa de mim reúne tudo na sua organização do GitHub que só pode ser desbloqueado por si: revisões pedidas a si ou às suas equipas, os seus pull requests com CI falhada e o motivo, conflitos de merge, alterações pedidas e PRs aprovados e prontos para merge. Atualiza-se a cada 3 minutos e aparece na secretária do seu Mac, na barra de menus e no painel na secretária.",
+    "shows": [
+      "Pull requests em que foi pedida a sua revisão, ou a revisão de uma das suas equipas",
+      "Os seus pull requests cuja CI falhou, com o motivo: testes, lint, build, timeout, disco cheio, memória esgotada, acesso negado e mais",
+      "Os seus pull requests com conflitos de merge ou alterações pedidas",
+      "Os seus pull requests aprovados e prontos para merge",
+      "Pull requests atribuídos a si"
+    ],
+    "how": [
+      "O Whoships pede ao GitHub os pull requests abertos da organização que acompanha em que foi pedida a sua revisão, ou a de uma equipa de que faz parte, e os seus próprios pull requests abertos com o estado das revisões e das verificações.",
+      "Quando uma verificação falha, o Whoships deduz o motivo a partir da conclusão da verificação, do nome do passo falhado e do fim do registo do job, para que a linha diga “Testes falharam” ou “Disco cheio” em vez de mostrar uma cruz vermelha. Cada registo é lido uma única vez e o resultado fica guardado no seu Mac."
+    ],
+    "access": "A sua sessão do GitHub com os âmbitos <code>repo</code>, <code>read:org</code> e <code>read:user</code>. Se a organização restringir apps OAuth, um proprietário aprova o Whoships uma vez.",
+    "faq": [
+      [
+        "É o mesmo que a página de pedidos de revisão do GitHub?",
+        "Abrange os mesmos pedidos de revisão, limitados à organização que acompanha, e acrescenta os seus próprios pull requests que precisam de ação: CI falhada com o motivo, conflitos, alterações pedidas e PRs prontos para merge. Fica na sua secretária em vez de num separador do navegador."
+      ],
+      [
+        "Inclui os pedidos enviados à minha equipa?",
+        "Sim. As revisões pedidas a uma equipa de que faz parte aparecem com o nome da equipa, para que veja do que a equipa está à espera."
+      ],
+      [
+        "Com que rapidez aparece um novo pedido de revisão?",
+        "O Whoships atualiza o seu próprio trabalho a cada 3 minutos, e pode atualizar a qualquer momento. Com as notificações ativadas, um novo item do nível que escolheu também mostra uma notificação do macOS."
+      ]
+    ]
+  },
+  "myWaiting": {
+    "name": "Estou à espera",
+    "title": "Os seus PRs à espera de revisão ou da CI | Whoships",
+    "description": "Veja quais dos seus pull requests do GitHub estão à espera da CI, de uma primeira revisão ou de nova revisão, e há quanto tempo, num widget no seu Mac.",
+    "h1": "Os seus pull requests que estão à espera de outra pessoa",
+    "answer": "O monitor Estou à espera lista os seus pull requests abertos que estão bloqueados por algo que não depende de si: CI ainda em execução, uma primeira revisão, uma nova revisão depois de ter feito push de alterações, ou nenhum revisor atribuído. Cada linha diz de quem ou de quê está à espera e há quanto tempo, para que saiba a quem dar um toque.",
+    "shows": [
+      "Os seus pull requests à espera de que a CI termine",
+      "Os seus pull requests à espera de uma primeira revisão, com os revisores pedidos",
+      "Os seus pull requests à espera de nova revisão depois de novos commits",
+      "Pull requests sem revisor atribuído",
+      "Os seus rascunhos, e a espera mais longa entre todos eles"
+    ],
+    "how": [
+      "O Whoships lê os seus pull requests abertos na organização acompanhada, com os revisores pedidos, as revisões e as execuções das verificações. Um pull request passa para Precisa de mim assim que precisa de ação sua, como uma verificação falhada ou alterações pedidas, por isso as duas listas nunca se sobrepõem."
+    ],
+    "access": "A sua sessão do GitHub com os âmbitos <code>repo</code>, <code>read:org</code> e <code>read:user</code>.",
+    "faq": [
+      [
+        "Porque é que falta um pull request nesta lista?",
+        "Precisa de algo da sua parte e, por isso, está em Precisa de mim, ou está num repositório que Definições › Repositórios não acompanha. Os repositórios sem pushes há 60 dias são ignorados."
+      ],
+      [
+        "Posso ver há quanto tempo cada pull request está à espera?",
+        "Sim. Cada linha mostra o tempo de espera, e o título do cartão mostra a espera mais longa entre os seus pull requests."
+      ],
+      [
+        "O Whoships lembra os revisores por mim?",
+        "Não. O Whoships só lê do GitHub e nunca publica comentários nem notifica ninguém. Clique numa linha para abrir o pull request no GitHub."
+      ]
+    ]
+  },
+  "globalAttention": {
+    "name": "Atenção",
+    "title": "CI a vermelho e pushes de risco no GitHub | Whoships",
+    "description": "O Whoships assinala CI a vermelho na main, force pushes, pushes diretos, merges sem revisão e hotfixes em toda a sua org do GitHub, na secretária do Mac.",
+    "h1": "O que está a arder na sua organização do GitHub",
+    "answer": "O monitor Atenção procura em toda a organização problemas que afetam todos: CI a vermelho no ramo predefinido ou de produção, CI a falhar em muitos repositórios ao mesmo tempo, falhas do GitHub Actions, force pushes e pushes diretos para ramos protegidos, merges que saltaram uma revisão obrigatória ou tinham verificações a vermelho, e hotfixes ou reverts a chegar à produção.",
+    "shows": [
+      "Ramos predefinidos ou de produção cuja CI falhou duas vezes seguidas",
+      "CI a falhar em muitos repositórios ao mesmo tempo, e incidentes do GitHub Actions em githubstatus.com",
+      "Force pushes e pushes diretos para o ramo predefinido, e ramos principais apagados",
+      "Merges que contornaram uma revisão obrigatória ou tinham verificações a falhar",
+      "Hotfixes e reverts com merge para produção"
+    ],
+    "how": [
+      "A cada 15 minutos, o Whoships lê os pushes recentes, os pull requests com merge e as execuções de workflows nos repositórios acompanhados. Um push conta como direto quando nenhum pull request o introduziu; um merge conta como sem revisão quando não teve nenhuma revisão de aprovação.",
+      "Os hotfixes são reconhecidos pelo nome do ramo (<code>hotfix/*</code>), pela etiqueta (<code>hotfix</code>, <code>incident</code>, <code>sev1</code>, <code>sev2</code>) ou por um título que começa por “Revert” ou “Hotfix”. Todos estes padrões podem ser alterados em Definições › Regras."
+    ],
+    "access": "A sua sessão do GitHub com os âmbitos <code>repo</code> e <code>read:org</code>. O estado do serviço do GitHub é público e não precisa de sessão.",
+    "faq": [
+      [
+        "O que conta como “CI a vermelho na main”?",
+        "Duas execuções falhadas seguidas no ramo predefinido ou num ramo de produção. O limite pode ser alterado em Definições › Regras."
+      ],
+      [
+        "O Whoships vê force pushes em todos os ramos?",
+        "Reporta force pushes para o ramo predefinido e para os ramos de produção, onde reescrevem o histórico partilhado. Os force pushes para ramos de funcionalidades são normais e são ignorados."
+      ],
+      [
+        "Os alertas de Atenção podem ir para o Slack?",
+        "Ainda não. Aparecem no widget, na barra de menus, no painel na secretária e como notificações do macOS. O reencaminhamento para o Slack ou o Teams está na lista de ideias."
+      ]
+    ]
+  },
+  "whoIsWorking": {
+    "name": "Quem faz o quê",
+    "title": "Veja em que trabalha a sua equipa no GitHub | Whoships",
+    "description": "O Whoships mostra os ramos, os PRs abertos, as chaves de ticket e o que cada pessoa entregou em 48 horas na sua organização do GitHub, no seu Mac.",
+    "h1": "Quem está a trabalhar em quê, sem perguntar no standup",
+    "answer": "O monitor Quem faz o quê mostra, para cada pessoa da sua organização do GitHub, os ramos em que fez push esta semana, o seu pull request aberto, as chaves de ticket nos nomes dos ramos e nos títulos dos PRs, e o que entregou nas últimas 48 horas. Responde a “em que está cada um?” antes do standup, com dados que o GitHub já tem.",
+    "shows": [
+      "Cada pessoa ativa com os ramos em que fez push esta semana",
+      "O seu pull request aberto e o respetivo repositório",
+      "Chaves de ticket como <code>ENG-123</code> encontradas nos nomes dos ramos e nos títulos dos PRs",
+      "O que cada pessoa fez merge nas últimas 48 horas"
+    ],
+    "how": [
+      "O Whoships lê os pushes e os pull requests recentes nos repositórios acompanhados e agrupa-os por autor. As chaves de ticket são reconhecidas com o padrão definido em Definições › Regras (por omissão, letras maiúsculas, um hífen e um número), por isso as chaves do Jira e do Linear funcionam sem ligar nenhuma das ferramentas."
+    ],
+    "access": "A sua sessão do GitHub com os âmbitos <code>repo</code> e <code>read:org</code>.",
+    "faq": [
+      [
+        "É uma forma de vigiar pessoas?",
+        "Mostra os mesmos ramos e pull requests que qualquer pessoa da organização já pode ver no GitHub, reunidos num só sítio. Não conta horas nem guarda histórico além do que o GitHub reporta."
+      ],
+      [
+        "Liga-se ao Jira ou ao Linear?",
+        "Não. Encontra as chaves de ticket nos nomes dos ramos e nos títulos dos PRs, por isso as chaves aparecem sem nenhum início de sessão extra."
+      ],
+      [
+        "Quem aparece na lista?",
+        "As pessoas que fizeram push de um ramo ou que abriram, atualizaram ou fizeram merge de um pull request nos repositórios acompanhados esta semana."
+      ]
+    ]
+  },
+  "activeRepos": {
+    "name": "Repos ativos",
+    "title": "Os repos mais ativos da sua org do GitHub | Whoships",
+    "description": "O Whoships ordena os repositórios da sua org do GitHub por commits, PRs abertos e com merge e contribuidores, com a tendência de 14 dias, no seu Mac.",
+    "h1": "Os repositórios mais ativos da sua organização",
+    "answer": "O monitor Repos ativos ordena os repositórios da sua organização do GitHub por commits, pull requests com merge e abertos e contribuidores desta semana, com um minigráfico de 14 dias e a tendência face à semana anterior. Mostra onde o trabalho está a acontecer neste momento.",
+    "shows": [
+      "Repositórios ordenados pela atividade desta semana",
+      "Commits, pull requests com merge, pull requests abertos e contribuidores por repositório",
+      "Um minigráfico de 14 dias e a variação face à semana anterior",
+      "Totais de toda a organização"
+    ],
+    "how": [
+      "O Whoships conta os commits no ramo predefinido e os pull requests abertos e com merge em cada repositório acompanhado, e depois ordena os repositórios por uma combinação de tudo isso. Os repositórios sem pushes há 60 dias são ignorados para poupar a quota da API do GitHub."
+    ],
+    "access": "A sua sessão do GitHub com os âmbitos <code>repo</code> e <code>read:org</code>.",
+    "faq": [
+      [
+        "Quantos repositórios pode o Whoships acompanhar?",
+        "Escolha os repositórios em Definições › Repositórios, ou acompanhe todos. No modo “todos os repositórios”, para nos 100 repositórios para que as atualizações fiquem dentro do limite horário da API do GitHub."
+      ],
+      [
+        "Os repositórios arquivados são incluídos?",
+        "Não. Os repositórios arquivados e os repositórios sem pushes há 60 dias são ignorados."
+      ],
+      [
+        "Posso ver isto para mais do que uma organização?",
+        "O Whoships acompanha uma organização de cada vez. Mudar de organização nas Definições apaga os dados e atualiza."
+      ]
+    ]
+  },
+  "activeDevs": {
+    "name": "Pessoas ativas",
+    "title": "Atividade da equipa no GitHub num relance | Whoships",
+    "description": "O Whoships mostra quem está ativo na sua organização do GitHub esta semana, por PRs com merge, revisões e pushes. Atividade, não uma nota de desempenho.",
+    "h1": "A atividade da equipa na sua organização do GitHub esta semana",
+    "answer": "O monitor Pessoas ativas lista quem está ativo na sua organização do GitHub esta semana, com os seus pull requests com merge, revisões e pushes. É uma vista da atividade, não uma nota de desempenho: ajuda-o a reparar em quem está a carregar as revisões ou em quem ficou calado, para que possa perguntar como está.",
+    "shows": [
+      "Pessoas ordenadas por pull requests com merge, revisões e pushes desta semana",
+      "Os pull requests com merge e abertos, as revisões e os pushes de cada pessoa",
+      "Quantas pessoas estiveram ativas e quantas fizeram revisões",
+      "Um minigráfico da atividade recente de cada pessoa"
+    ],
+    "how": [
+      "O Whoships conta os pull requests, as revisões e os pushes por autor nos repositórios acompanhados. Os bots, como o Dependabot, ficam de fora."
+    ],
+    "access": "A sua sessão do GitHub com os âmbitos <code>repo</code> e <code>read:org</code>.",
+    "faq": [
+      [
+        "Devo usar isto para avaliar programadores?",
+        "Não. O número de pull requests e de pushes não diz nada sobre o valor do trabalho. O Whoships chama ao cartão atividade de propósito. Use-o para detetar a carga de revisões e pessoas que possam precisar de ajuda."
+      ],
+      [
+        "Inclui bots?",
+        "Não. O Dependabot, o Renovate e outras contas de bots ficam fora da classificação."
+      ],
+      [
+        "Que período abrange?",
+        "Os últimos 7 dias, comparados com os 7 dias anteriores."
+      ]
+    ]
+  },
+  "flowHealth": {
+    "name": "Saúde do fluxo",
+    "title": "Cycle time dos PRs e bloqueios nas revisões | Whoships",
+    "description": "O Whoships acompanha o cycle time dos PRs, o tempo até à primeira revisão, PRs parados e demasiado grandes e bloqueios nas revisões da sua org, no Mac.",
+    "h1": "Cycle time dos pull requests e estrangulamentos nas revisões",
+    "answer": "O monitor Saúde do fluxo mostra com que fluidez os pull requests passam pela revisão na sua organização do GitHub: o tempo mediano até à primeira revisão e o cycle time, além dos pull requests que estão parados. Assinala PRs parados, PRs sem revisão ao fim de um dia, PRs demasiado grandes, rascunhos a envelhecer, revisores com uma pilha de pedidos e ramos abandonados.",
+    "shows": [
+      "Tempo mediano até à primeira revisão e cycle time mediano (da abertura ao merge)",
+      "Pull requests parados: sem atualizações há 3 dias",
+      "Pull requests sem revisão um dia depois de abertos",
+      "Pull requests demasiado grandes: mais de 1000 linhas alteradas",
+      "Rascunhos com mais de 7 dias, e ramos sem commits há 30 dias e sem PR",
+      "Estrangulamentos nas revisões: pessoas com 3 ou mais pedidos de revisão pendentes"
+    ],
+    "how": [
+      "O Whoships lê os pull requests abertos e os que tiveram merge recentemente, com as suas revisões. O tempo até à primeira revisão vai da abertura até à primeira revisão de alguém que não o autor; o cycle time vai da abertura até ao merge. Ambos são medianas, por isso um pull request antigo não os distorce.",
+      "Os limites (3 dias para parado, 7 para rascunhos a envelhecer, 30 para ramos abandonados, 1000 linhas para demasiado grande) podem ser alterados em Definições › Regras."
+    ],
+    "access": "A sua sessão do GitHub com os âmbitos <code>repo</code> e <code>read:org</code>.",
+    "faq": [
+      [
+        "Qual é um bom tempo até à primeira revisão?",
+        "Muitas equipas apontam para o mesmo dia útil. O que mais importa é a tendência: se a mediana continua a subir, as revisões estão a tornar-se o estrangulamento."
+      ],
+      [
+        "Como é medido o cycle time?",
+        "Desde o momento em que um pull request é aberto até ao momento do merge, como mediana dos pull requests com merge recente nos repositórios acompanhados."
+      ],
+      [
+        "O Whoships precisa de outra ferramenta de métricas para isto?",
+        "Não. Calcula tudo a partir da API do GitHub no seu Mac. Não há servidor, nem conta, nem nada para instalar nos seus repositórios."
+      ]
+    ]
+  },
+  "delivery": {
+    "name": "Entrega (DORA)",
+    "title": "Métricas DORA do GitHub, no seu Mac | Whoships",
+    "description": "O Whoships mede as quatro métricas DORA a partir do GitHub: frequência de implementação, lead time, taxa de falha e recuperação, por repo, sem servidor.",
+    "h1": "Métricas DORA a partir do GitHub, sem uma plataforma de métricas",
+    "answer": "O monitor Entrega mede as quatro métricas DORA da sua organização do GitHub: frequência de implementação, lead time das alterações, taxa de falha de alterações e tempo de recuperação. Calcula-as por repositório e no total, a partir de dados que já estão no GitHub, com o nível de desempenho DORA de cada uma, e não precisa de servidor, agente nem alterações aos pipelines.",
+    "shows": [
+      "Implementações por semana, com a variação face ao período anterior",
+      "Lead time das alterações, taxa de falha de alterações e tempo de recuperação",
+      "O nível DORA (Elite, Alto, Médio ou Baixo) no total e por repositório",
+      "De que fonte vêm as implementações de cada repositório: Deployments, releases ou merges",
+      "Implementações que precisaram de correção, e quanto tempo demorou a recuperação"
+    ],
+    "how": [
+      "As implementações vêm de GitHub Deployments para um ambiente de produção quando um repositório os usa; caso contrário, de releases; caso contrário, de merges para um ramo de produção (<code>main</code>, <code>master</code>, <code>production</code>, <code>prod</code> ou <code>release/*</code> por omissão).",
+      "Uma implementação conta como falhada quando chega um hotfix ou um revert nas 24 horas seguintes, e o tempo de recuperação conta até essa correção ser implementada. O lead time vai do primeiro commit de um pull request até à implementação que o entregou. Os ramos, os ambientes e os padrões de hotfix estão em Definições › Regras."
+    ],
+    "access": "A sua sessão do GitHub com os âmbitos <code>repo</code> e <code>read:org</code>. Sem alterações aos seus repositórios nem à CI.",
+    "faq": [
+      [
+        "Preciso de GitHub Deployments para ter métricas DORA?",
+        "Não. O Whoships usa Deployments quando um repositório os tem e, se não, recorre a releases ou a merges para um ramo de produção. O cartão mostra que fonte usa cada repositório."
+      ],
+      [
+        "Como sabe o Whoships que uma implementação falhou?",
+        "Quando chega um hotfix ou um revert nas 24 horas seguintes a uma implementação. Os hotfixes são reconhecidos pelo nome do ramo, pela etiqueta ou pelo título, e pode alterar os padrões para corresponderem à sua equipa."
+      ],
+      [
+        "É tão exato como uma plataforma DORA dedicada?",
+        "É uma boa estimativa feita só com dados do GitHub. As plataformas que se ligam à sua ferramenta de incidentes e aos seus pipelines de CI conseguem medir falhas e recuperações com mais precisão. Consulte <a href=\"/pt-pt/compare/whoships-vs-engineering-metrics-platforms/\">quando uma plataforma é a melhor escolha</a>."
+      ]
+    ]
+  },
+  "security": {
+    "name": "Segurança",
+    "title": "Alertas do Dependabot e de segurança da org | Whoships",
+    "description": "O Whoships reúne alertas do Dependabot, code scanning e secret scanning, ramos desprotegidos e novos colaboradores da sua org do GitHub, no seu Mac.",
+    "h1": "Alertas de segurança de toda a sua organização do GitHub",
+    "answer": "O monitor Segurança reúne num só cartão os problemas de segurança da sua organização do GitHub: alertas do Dependabot, de code scanning e de secret scanning, ramos predefinidos sem proteção ou com proteção fraca, merges sem uma revisão de aprovação, e novos colaboradores externos e membros.",
+    "shows": [
+      "Alertas altos e críticos do Dependabot, de code scanning e de secret scanning",
+      "Ramos predefinidos sem proteção, ou com lacunas como nenhuma revisão obrigatória, nenhuma verificação obrigatória ou force pushes permitidos",
+      "Pull requests com merge sem aprovação nos últimos 7 dias",
+      "Novos colaboradores externos e novos membros da organização"
+    ],
+    "how": [
+      "O Whoships lê os alertas que as funcionalidades de segurança do GitHub já geram e verifica as regras de proteção de ramos e os rulesets no ramo predefinido de cada repositório acompanhado. Não analisa código por si próprio."
+    ],
+    "access": "Os alertas de segurança exigem as funcionalidades ativadas nos repositórios e acesso de gestor de segurança ou de administrador. Os colaboradores externos exigem acesso de administrador da organização. O Whoships mostra o que consegue ler e indica o que não conseguiu.",
+    "faq": [
+      [
+        "Porque é que o cartão diz que faltam alguns alertas?",
+        "O GitHub só mostra os alertas de segurança a quem tem acesso a eles, normalmente administradores e gestores de segurança, e só nos repositórios em que as funcionalidades estão ativadas. O Whoships lista nas notas do cartão os repositórios que não conseguiu ler."
+      ],
+      [
+        "O Whoships analisa o meu código?",
+        "Não. Mostra os alertas gerados pelo próprio Dependabot, code scanning e secret scanning do GitHub, juntamente com as lacunas na proteção de ramos."
+      ],
+      [
+        "Precisa do GitHub Advanced Security?",
+        "Os alertas do Dependabot são gratuitos no GitHub. O code scanning e o secret scanning em repositórios privados precisam dos produtos de segurança pagos do GitHub; sem eles, esses alertas ficam simplesmente vazios."
+      ]
+    ]
+  },
+  "ciHealth": {
+    "name": "Saúde da CI",
+    "title": "Workflows instáveis e falhados no GitHub Actions | Whoships",
+    "description": "O Whoships encontra workflows instáveis do GitHub Actions, taxas de falha, execuções mais lentas, tempo em fila e runners offline da sua org, no seu Mac.",
+    "h1": "Workflows do GitHub Actions instáveis, a falhar e lentos",
+    "answer": "O monitor Saúde da CI mostra como está o GitHub Actions em toda a sua organização: a taxa de sucesso em 7 dias, os workflows que falham com frequência, os workflows instáveis que só passam à segunda tentativa, os workflows que ficaram mais lentos, o tempo de espera pelos runners, os runners alojados pelo próprio que estão offline e para onde vai o tempo de CI.",
+    "shows": [
+      "Taxa de sucesso em 7 dias, execuções que só passaram à segunda tentativa, tempo mediano de execução e tempo em fila dos runners",
+      "Workflows com uma taxa de falha elevada",
+      "Workflows instáveis: um commit que falhou e depois passou, ou uma nova execução que passou",
+      "Workflows cujas execuções bem-sucedidas recentes são 30% mais lentas do que antes",
+      "Runners alojados pelo próprio que estão offline, e os workflows que usam mais tempo de CI ou minutos faturados"
+    ],
+    "how": [
+      "O Whoships lê a última semana de execuções de workflows nos repositórios acompanhados. Um workflow é instável quando pelo menos duas execuções só passaram depois de falharem no mesmo commit ou numa nova execução. Mais lento significa que a mediana das últimas 10 execuções bem-sucedidas está 30% acima das execuções anteriores.",
+      "Para cada job falhado nos seus próprios pull requests, o Whoships também deduz o motivo da falha a partir do passo falhado e do fim do registo: testes, lint, verificação de tipos, build, timeout, disco cheio, memória esgotada, rede, acesso negado e mais."
+    ],
+    "access": "A sua sessão do GitHub com o âmbito <code>repo</code>. Os runners alojados pelo próprio exigem acesso de administrador da organização, e os minutos faturados exigem acesso de proprietário ou de gestor de faturação.",
+    "faq": [
+      [
+        "Como decide o Whoships que um workflow é instável?",
+        "Quando pelo menos duas execuções numa semana só passaram à segunda tentativa: o mesmo commit falhou e depois passou, ou uma nova tentativa de execução foi bem-sucedida. Cinco ou mais elevam-no a aviso."
+      ],
+      [
+        "Funciona com runners alojados pelo próprio?",
+        "Sim. As execuções em runners alojados pelo próprio contam como quaisquer outras e, com acesso de administrador da organização, o Whoships também mostra os runners que estão offline."
+      ],
+      [
+        "O Whoships descarrega todos os meus registos de CI?",
+        "Só o registo de um job falhado nos seus próprios pull requests, uma vez, para encontrar o motivo da falha. O resultado fica guardado no seu Mac e o registo não é armazenado."
+      ]
+    ]
+  }
+}

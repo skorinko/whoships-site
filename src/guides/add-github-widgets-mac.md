@@ -4,6 +4,7 @@ h1: Add GitHub widgets to your Mac desktop
 short: Add GitHub widgets on Mac
 description: "Step by step: put GitHub pull requests, reviews and CI on your Mac desktop with widgets, pick what each shows, and three layouts for different roles."
 layout: article.njk
+order: 2
 updated: 2026-11-20
 faqItems:
   - ["Does GitHub have a Mac widget?", "No. GitHub's own Mac app, GitHub Desktop, is a Git client without widgets. Whoships adds Mac widgets for one GitHub organization."]
@@ -38,7 +39,7 @@ faqItems:
 
 **For a developer.** A large [Needs me](/watchers/pull-requests-waiting-for-my-review/) widget and a medium [I'm waiting on](/watchers/my-pull-requests-waiting-on-review/). You see reviews to do and who you're waiting for without switching apps.
 
-**For a team lead or staff engineer.** An extra large widget with Needs me and [Attention](/watchers/stale-pull-requests/), plus a medium [Flow health](/watchers/pull-request-cycle-time/). That covers your own queue, anything on fire and where reviews are stuck.
+**For a team lead or staff engineer.** An extra large widget with Needs me and [Attention](/watchers/red-ci-force-pushes/), plus a medium [Flow health](/watchers/pull-request-cycle-time/). That covers your own queue, anything on fire and where reviews are stuck.
 
 **For a CTO or engineering manager.** Medium widgets for [Delivery (DORA)](/watchers/dora-metrics/), [Security](/watchers/security-alerts/) and [CI health](/watchers/github-actions-failures/), and a small **Most urgent**. Or skip widgets and turn on the [desktop dashboard](/github-dashboard-mac/), which shows every card at once behind your windows.
 

@@ -2,8 +2,9 @@
 title: "Why Did My GitHub Actions Run Fail? Quick Diagnosis"
 h1: Why did my GitHub Actions run fail?
 short: Why GitHub Actions failed
-description: "How to find the reason a GitHub Actions run failed fast: read the failed step, the end of the log, and spot common causes like timeouts, disk and flaky tests."
+description: "Find why a GitHub Actions run failed, fast: read the failed step and the end of the log, and spot common causes like timeouts, disk and flaky tests."
 layout: article.njk
+order: 4
 updated: 2026-11-20
 faqItems:
   - ["Where is the error in a GitHub Actions log?", "Open the failed run, click the failed job, and expand the step with the red cross. The error is almost always in the last 20 to 50 lines of that step."]
@@ -47,4 +48,4 @@ Click **Re-run jobs › Re-run failed jobs**. If the same commit passes without 
 
 [Whoships](/watchers/github-actions-failures/) reads failures for you. For your own pull requests, its Needs me watcher shows the reason a check failed right in the widget: tests, lint, type check, build, security scan, deploy, migrations, timeout, cancelled, out of disk, out of memory, network, merge conflict, access denied, invalid workflow, needs approval or runner problem. It works this out from the check's conclusion, the failed step's name and the end of the job log, reading each log once.
 
-For the whole organization, the [CI health watcher](/watchers/github-actions-failures/) lists workflows that fail often, flaky workflows, workflows that got 30% slower, runner queue time and offline self-hosted runners, and the [Attention watcher](/watchers/stale-pull-requests/) warns when `main` turns red.
+For the whole organization, the [CI health watcher](/watchers/github-actions-failures/) lists workflows that fail often, flaky workflows, workflows that got 30% slower, runner queue time and offline self-hosted runners, and the [Attention watcher](/watchers/red-ci-force-pushes/) warns when `main` turns red.

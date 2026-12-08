@@ -10,7 +10,7 @@ eleventyExcludeFromCollections: true
 
 Key facts:
 - Watches one GitHub organization on github.com (including GitHub Enterprise Cloud). GitHub Enterprise Server is not supported yet. Mac only; not on iPhone, iPad, Windows or Linux.
-- Ten watchers: {% for w in watchers %}{{ w.name }}{% if not loop.last %}, {% endif %}{% endfor %}. Refresh every 3 minutes (your own PRs), 15 minutes (organization activity) or 60 minutes (delivery, security, CI health).
+- Ten watchers: {% for w in watchers %}{{ t.watcherNames[w.key] }}{% if not loop.last %}, {% endif %}{% endfor %}. Refresh every 3 minutes (your own PRs), 15 minutes (organization activity) or 60 minutes (delivery, security, CI health).
 - Shows in desktop widgets (small to extra large), the menu bar, a full-desktop dashboard behind windows, and macOS notifications.
 - Explains why CI failed (tests, lint, build, timeout, out of disk, out of memory, network, access denied and more) from the check, the failed step and the job log.
 - DORA metrics from GitHub Deployments, releases or merges to production branches; a deploy counts as failed when a hotfix or revert lands within 24 hours.
@@ -33,18 +33,31 @@ Key facts:
 
 ## Watchers
 {%- for w in watchers %}
-- [{{ w.name }}]({{ site.url }}/watchers/{{ w.slug }}/): {{ w.description }}
+- [{{ watcherText.en[w.key].name }}]({{ site.url }}/watchers/{{ w.slug }}/): {{ watcherText.en[w.key].description }}
 {%- endfor %}
 
 ## Guides
-{%- for g in collections.guide %}{% if g.data.short %}
+{%- for g in collections.guides | inLocale("en") %}{% if g.data.short %}
 - [{{ g.data.h1 or g.data.title }}]({{ g.url | absolute }}): {{ g.data.description }}
 {%- endif %}{% endfor %}
 
 ## Comparisons
-{%- for g in collections.compare %}{% if g.data.short %}
+{%- for g in collections.compare | inLocale("en") %}{% if g.data.short %}
 - [{{ g.data.h1 or g.data.title }}]({{ g.url | absolute }}): {{ g.data.description }}
 {%- endif %}{% endfor %}
+
+## Use cases
+{%- for g in collections.for | inLocale("en") %}
+- [{{ g.data.h1 or g.data.title }}]({{ g.url | absolute }}): {{ g.data.description }}
+{%- endfor %}
+
+## Glossary
+{%- for g in collections.glossary | inLocale("en") %}
+- [{{ g.data.h1 or g.data.title }}]({{ g.url | absolute }}): {{ g.data.description }}
+{%- endfor %}
+
+## Other languages
+The site is also in {% for l in site.locales %}{% if l.code != "en" %}{{ l.name }} ({{ site.url }}{{ l.prefix }}/){% if not loop.last %}, {% endif %}{% endif %}{% endfor %}.
 
 ## Optional
 - [Full text of the main pages]({{ site.url }}/llms-full.txt)

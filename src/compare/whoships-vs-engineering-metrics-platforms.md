@@ -2,8 +2,9 @@
 title: "Whoships vs LinearB and Swarmia for DORA Metrics"
 h1: Whoships vs engineering-metrics platforms
 short: Whoships vs LinearB and Swarmia
-description: "LinearB and Swarmia are cloud platforms for DORA and engineering metrics, priced per developer. When they're the better choice, and when Whoships is enough."
+description: "LinearB and Swarmia are cloud platforms for DORA metrics, priced per developer. When they're the better choice, and when Whoships is enough."
 layout: article.njk
+order: 4
 updated: 2026-11-20
 faqItems:
   - ["How much do LinearB and Swarmia cost?", "On 20 November 2026, LinearB listed $29 per user per month (annual, minimum 50 users) with a 45-day trial and no free tier. Swarmia was free for up to 9 developers, then from $45 per developer per month billed annually."]
